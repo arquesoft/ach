@@ -1,8 +1,8 @@
 <?xml  version='1.0' encoding='windows-1252' ?>
 <MDG.Technology version="1.0"><Documentation id="ACHMDG" name="ACH" version="1.0" notes="MDG Technology for ACH - Developed by Arquesoft" supportURI="support@arquesoft.com"/><Logo><Image type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk1ayQAAAAAAAIoAAAB8AAAAzAAAAFQAAAABABgAAAAAANDIAAAjLgAAIy4A
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-AAAA////////////////////////////////////////////////////////
+AAAAAAAAAAAAGCF6I/cBAABA9bAB9wEAAAgAoOT7fwAA+C+g5Pt/AAAYIXoj
+9wEAAPDpICL3AQAAAAAAAAAAAACQLaDk+38AAFAheiP3AQAA+CqxAfcBAAAY
+KXoj////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////
 /////////f7//f///f///f7/////////////////////////////////////
 /////////////////////////////////////////////f7/////////////
@@ -1168,25 +1168,25 @@ pl4D////pl4Dpl4Dpl4D////////////////////////pl4D////////////
 	<Documentation id="7D149D7EF9" name="ACH" version="1.0" notes="ACH"/>
 	<Content>
 		<Stereotypes>
-			<Stereotype name="Agrupamiento Nube" metatype="Despliegue Nube" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Grouping" baseStereotypes="ArchiMate3::ArchiMate_Grouping">
+			<Stereotype name="Agrupamiento Nube" metatype="Despliegue Nube" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Grouping" baseStereotypes="Archimate2::ArchiMate_Grouping">
 				<AppliesTo>
 					<Apply type="Boundary"/>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="CSP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Cuenta Nube" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 					<Tag name="Otro CSP" type="" description="" unit="" values="" default=""/>
 					<Tag name="Tipo Agrupamiento Nube" type="" description="" unit="" values="" default=""/>
-					<Tag name="Tipo Ambiente" type="" description="" unit="" values="" default=""/>
-					<Tag name="Cuenta Nube" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Aplicación" metatype="Aplicación" notes="" cx="0" cy="0" bgcolor="16776883" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_ApplicationComponent" baseStereotypes="ArchiMate3::ArchiMate_ApplicationComponent">
+			<Stereotype name="Aplicación" metatype="Aplicación" notes="" cx="0" cy="0" bgcolor="16776883" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_ApplicationComponent" baseStereotypes="Archimate2::ArchiMate_ApplicationComponent">
 				<AppliesTo>
 					<Apply type="Component">
-						<Property name="isIndirectlyInstantiated" value="true"/>
-						<Property name="_makeComposite" value="True"/>
 						<Property name="_defaultDiagramType" value="ACH::Diagrama de Aplicaciones"/>
+						<Property name="_makeComposite" value="True"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
@@ -1195,13 +1195,14 @@ pl4D////pl4Dpl4Dpl4D////////////////////////pl4D////////////
 					<Tag name="Tipo Aplicación" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Appliance" metatype="Appliance" instanceType="Sistema" notes="" cx="0" cy="0" bgcolor="11075496" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Device" baseStereotypes="ArchiMate3::ArchiMate_Device">
+			<Stereotype name="Appliance" metatype="Appliance" instanceType="Sistema" notes="" cx="0" cy="0" bgcolor="11075496" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Device" baseStereotypes="Archimate2::ArchiMate_Device">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
@@ -1217,13 +1218,14 @@ pl4D////pl4Dpl4Dpl4D////////////////////////pl4D////////////
 					<Tag name="_lineStyle" type="" description="" unit="" values="" default="OrthogonalR"/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Balanceador" metatype="Balanceador" notes="" cx="0" cy="0" bgcolor="9830293" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Device" baseStereotypes="ArchiMate3::ArchiMate_Device">
+			<Stereotype name="Balanceador" metatype="Balanceador" notes="" cx="0" cy="0" bgcolor="9830293" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Device" baseStereotypes="Archimate2::ArchiMate_Device">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
@@ -1273,6 +1275,7 @@ oT1qUEsFBgAAAAABAAEAPgAAAJUCAAAAAA==
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
@@ -1318,10 +1321,10 @@ I6I9alBLBQYAAAAAAQABAD4AAACWAgAAAAA=
 </Image>
 				<AppliesTo>
 					<Apply type="Class">
+						<Property name="_defaultDiagramType" value="ACH::Diagrama de Datos"/>
+						<Property name="_makeComposite" value="True"/>
 						<Property name="isActive" value=""/>
 						<Property name="isIndirectlyInstantiated" value="true"/>
-						<Property name="_makeComposite" value="True"/>
-						<Property name="_defaultDiagramType" value="ACH::Diagrama de Datos"/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
@@ -1403,7 +1406,7 @@ AAEAAQA+AAAAWwUAAAAA
 					<Tag name="Tipo Capacidad" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Cliente" metatype="Cliente" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessActor" baseStereotypes="ArchiMate3::ArchiMate_BusinessActor">
+			<Stereotype name="Cliente" metatype="Cliente" instanceType="Instancia de Cliente" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
 AAAAAAAAAAAAwMDAwMDAwMDAwMDArq6ugIGBWoeQPJWjO5WjW4aPgYGBrq6u
 wMDAwMDAwMDAwMDAwMDAwMDAvb29f4WGQqa1XOH1YOr/YOr/YOr/YOr/XOH1
@@ -1455,7 +1458,7 @@ SwUGAAAAAAEAAQA+AAAAGAMAAAAA
 					<Tag name="Tipo Cliente" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Componente de Negocio" metatype="Componente de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_ApplicationComponent" baseStereotypes="ArchiMate3::ArchiMate_ApplicationComponent">
+			<Stereotype name="Componente de Negocio" metatype="Componente de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_ApplicationComponent" baseStereotypes="Archimate2::ArchiMate_ApplicationComponent">
 				<AppliesTo>
 					<Apply type="Component">
 						<Property name="isIndirectlyInstantiated" value="true"/>
@@ -1536,35 +1539,46 @@ wMDAwMDAwMDAwMDA
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Direccionador" metatype="Direccionador" notes="" cx="0" cy="0" bgcolor="16761024" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Driver" baseStereotypes="ArchiMate3::ArchiMate_Driver">
+			<Stereotype name="Decision de Arquitectura" metatype="Decisión de Arquitectura" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Feature">
+						<Property name="isStatic" value="false"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ID Decisión de Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="RAS" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Direccionador" metatype="Direccionador" notes="" cx="0" cy="0" bgcolor="16761024" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Driver" baseStereotypes="Archimate2::ArchiMate_Driver">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Dispositivo" metatype="Dispositivo" notes="" cx="0" cy="0" bgcolor="7798646" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Device" baseStereotypes="ArchiMate3::ArchiMate_Device">
+			<Stereotype name="Dispositivo" metatype="Dispositivo" notes="" cx="0" cy="0" bgcolor="7798646" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Device" baseStereotypes="Archimate2::ArchiMate_Device">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Elemento de Nube" metatype="Elemento de Nube" instanceType="Sistema" notes="" cx="0" cy="0" bgcolor="15453831" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_SystemSoftware" baseStereotypes="ArchiMate3::ArchiMate_SystemSoftware">
+			<Stereotype name="Elemento de Nube" metatype="Elemento de Nube" instanceType="Sistema" notes="" cx="0" cy="0" bgcolor="15453831" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_SystemSoftware" baseStereotypes="Archimate2::ArchiMate_SystemSoftware">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
-					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="CSP" type="" description="" unit="" values="" default=""/>
-					<Tag name="Otro CSP" type="" description="" unit="" values="" default=""/>
-					<Tag name="Tipo Elemento Nube" type="" description="" unit="" values="" default=""/>
-					<Tag name="Tipo Despliegue Nube" type="" description="" unit="" values="" default=""/>
-					<Tag name="Tipo Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="Cuenta Nube" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+					<Tag name="Otro CSP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Despliegue Nube" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Elemento Nube" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="Entorno Ejecucion Nube" metatype="Despliegue Nube" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
@@ -1574,15 +1588,35 @@ wMDAwMDAwMDAwMDA
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
-					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="CSP" type="" description="" unit="" values="" default=""/>
-					<Tag name="Otro CSP" type="" description="" unit="" values="" default=""/>
-					<Tag name="Tipo Ambiente Nube" type="" description="" unit="" values="" default=""/>
 					<Tag name="Cuenta Nube" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+					<Tag name="Otro CSP" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Estructura de Negocio" metatype="Estructura de Negocio" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Grouping" baseStereotypes="ArchiMate3::ArchiMate_Grouping">
+			<Stereotype name="Estructura de Negocio" metatype="Estructura de Negocio" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Grouping" baseStereotypes="Archimate2::ArchiMate_Grouping">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAw7+51ruE2bt6y76qwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxb642LWI0Lmc0bia27N6
+1baPwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxb2317CPz7Wh0bWe1q+O
+0bWe2ayEyLuywMDAwMDAwMDAwMDAwMDAwMDAwMDAx7u216uYwcC+zLau2KuX
+0bGk0bGk2KqW16uYx7u2wMDAwMDAwMDAwcDAy7Wz0a6r16aiwcDAwMDAwMDA
+xbu70q6r2aSfw729wcDA16ej0a6ry7WzwcDA1KawzLG325yqwcDAwMDAwr+/
+y7K3xLy92Z+sw72+wMDAwMDAwcDA25yqzLG31Kaw1qC6wMDA1KO6w73AwMDA
+za+906W625e41KO7wb/AwMDAwMDAw73A1KO6wMDA1qC6z57CwMDAxrTBy6rB
+wMDAwL/A0pfCwb3AxrbAxrXAwMDAwMDAy6rBxrTBwMDAz57CxZ3GwMDAwMDA
+xpXGw67Dw67DxpnGxpfGxpvGxJ7Fw67Dw67DxpXGwMDAwMDAxZ3Gu5vJwMDA
+v7nCuYnOvq7FuYvNvrfDva3FvrPDv7fCuozMvq7FuYnOv7nCwMDAu5vJspzM
+sJfOtKHLvbnDwMDAsJfOwMDAua7HrpHPwMDAsZjNwMDAvbnDtKHLsJfOspzM
+wMDAwMDAwMDAwMDAwMDAqJfRwMDApZHTtK3JwMDAqZfRwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAopjUurjFtbLIr6rMubfFo5jUwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAvr7Bm5fZmZTZmZXZnJfZvr7CwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
 				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAH6IFV1PtkrtZgMAABAKAAAHABEAc3RyLmRhdFVUDQAH84SI
 avOEiGrzhIhqfZbdThRBEIXrVhLfYbPcQKIoaLzQeIEC0UTBiBd4ZfaPZXRh
 15kFQePD8gC8g+ermnZ2ZmfJZv66u6pOnTpdvYWdWc9mNrKOnestswu9/bGH
@@ -1611,19 +1645,19 @@ AAAAAAEAAQA+AAAAnAMAAAAA
 					<Apply type="Boundary"/>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Evaluación" metatype="Evaluación" notes="" cx="0" cy="0" bgcolor="16761024" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Assessment" baseStereotypes="ArchiMate3::ArchiMate_Assessment">
+			<Stereotype name="Evaluación" metatype="Evaluación" notes="" cx="0" cy="0" bgcolor="16761024" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Assessment" baseStereotypes="Archimate2::ArchiMate_Assessment">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Instancia de Aplicación" metatype="Instancia de Aplicación" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_ApplicationComponent" baseStereotypes="ArchiMate3::ArchiMate_ApplicationComponent">
+			<Stereotype name="Instancia de Aplicación" metatype="Instancia de Aplicación" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_ApplicationComponent" baseStereotypes="Archimate2::ArchiMate_ApplicationComponent">
 				<AppliesTo>
 					<Apply type="Component">
-						<Property name="isIndirectlyInstantiated" value="true"/>
-						<Property name="_makeComposite" value="True"/>
 						<Property name="_defaultDiagramType" value="ACH::Diagrama de Aplicaciones"/>
+						<Property name="_makeComposite" value="True"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
@@ -1632,37 +1666,88 @@ AAAAAAEAAQA+AAAAnAMAAAAA
 					<Tag name="Tipo de Ejecutable" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
+			<Stereotype name="Instancia de Cliente" metatype="Instancia de Cliente" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAC6DK10Dk9ZLPQEAAMgCAAAHABEAc3RyLmRhdFVUDQAHYyuk
+amMrpGpjK6RqdVLBSsNQEJyz4D88PLXQNhbEg+JBSw4erCL+QBO1jaRpzIsg
+iB/rB/gPzux7oQkq5W12Z2eyk31NkMBhjhnjFUrs8Io3PLF6ZMxZN1ihRcGs
+IlqzEuKIVOyXZBdEHNmlodJUPA6e1ZanNI1jFGOHDC9kt8wOcfDPnP17FlQV
+5FTsyteHqVz8Jeb/jjxNy6M+zJPG2XTl3r5MrlV75jXRxhRiy0djXjbGGGFp
+nZb1FCkxz3w8mK5+563v/oLniPqU8Xyg+O19YW7X0XNwq72tiIUvkDNvsetr
+I5m5bfBtSOhK9xV10nR4iss/Jl/jhpu7xT0e2F8ypjgztu5Ju9/GKeE9mWW6
+l3D3BdFw92HKs+1DzrXvdz5z28tsMHv/bSNuR/+gboNTnOKE7JrVmr0J2ce9
+OOezn43jbj95fgBQSwECFwsUAAAACAAugytdA5PWSz0BAADIAgAABwAJAAAA
+AAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAHYyukalBLBQYAAAAAAQABAD4AAABz
+AQAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Object"/>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Instancia de Tercero" metatype="Instancia de Tercero" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIANyQK12GB262TAEAAOoCAAAHABEAc3RyLmRhdFVUDQAHFkOk
+ahZDpGoWQ6RqdZLdSsNAEIXnWvAdFq9aaBsL4oXiRZVceOEP0hewaUwDSRqT
+VIriw/oAvoPfzCa2oUrY2Z2fM3P2bAIJxMlUJthryWQtr7KRGG+JjfAreZZG
+Uk4F0RJPIw4b8+VEMvx3izsiGfbbkAXLYT3+zbzSOjrDOKI5ewKqkGM5+mdm
++tttTr7CU6vdPgzl2i+wuzySqQ3j8R0v7eSnxuT1lqllHd4GXtpTEVqtPPR+
+kaysYiD3lmnwxxISqzkPe9M1n9qcpsf+inUCPsRe9hCH3G+MbdJyPtTIM6vN
+dvmMioWxrdBdIz6ruK8Wp5guHsrsj8m3codyD/KExjPYzqm7sGp9T9U+b6f4
+Pgs76buoiqr1ktVp5+TF9FDmqveWPTJdJr3Zu7sNUEdr9N+r6LFG58bO3WuP
+5VzOeKctPUpmJiBG9Djds1P2/dOwVfyT9QNQSwECFwsUAAAACADckCtdhgdu
+tkwBAADqAgAABwAJAAAAAAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAHFkOkalBL
+BQYAAAAAAQABAD4AAACCAQAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Object"/>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Instancia Rol de Negocio" metatype="Instancia Rol de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIANKNKF0iKABtQgEAANACAAAHABEAc3RyLmRhdFVUDQAH4Umg
+auFJoGrhSaBqdVHbSsNAFJxnwX9Y+tRCk6ggUsUHlTz4YBXxB5pYa2Sb1iSC
+IH6sH+A/OGd2SwgqYU/ObXZmz8mQweEQKe0lPDZ4xRuWjB5pS8YNFuhQ0auZ
+3TKyjGOmZt2zu2LGsdsra5iax6FltObxwjha69igwAu7O3r72PuHp7/nnsdw
+H+p28cuk+441YykjLvAsdYOxmt/qRabW4pb+ltlGCOs2/kYantUxxlyVjnGC
+nLmW/mTAbvVKPN1A9TnPiPic9myA+K39SmpXUXNQa/NaMBdeYMpa2V3ds6OQ
+2gbfyoSq4b4izjC7fI6LP5ivccPJ3XKyD6zPaXOcqtvmbDNfR5ZwTyHP9hF2
+XjEbdh5YnjQPU27zfue/1FzSAXf/tjGn0+83IdY2nEj7in7YZso91YxHmBJ9
+IHuEY/1nMT5hPImT/pT9AVBLAQIXCxQAAAAIANKNKF0iKABtQgEAANACAAAH
+AAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAfhSaBqUEsFBgAAAAABAAEA
+PgAAAHgBAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Object"/>
+				</AppliesTo>
+			</Stereotype>
 			<Stereotype name="Integración" metatype="Integración" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="Assembly">
 						<Property name="direction" value="Source -&gt; Destination"/>
 					</Apply>
 				</AppliesTo>
-				<TaggedValues>
-					<Tag name="_lineStyle" type="" description="" unit="" values="" default="OrthogonalR"/>
-				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Interesado" metatype="Interesado" notes="tere" cx="0" cy="0" bgcolor="16761024" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Stakeholder" baseStereotypes="ArchiMate3::ArchiMate_Stakeholder">
+			<Stereotype name="Interesado" metatype="Interesado" notes="tere" cx="0" cy="0" bgcolor="16761024" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Stakeholder" baseStereotypes="Archimate2::ArchiMate_Stakeholder">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Interfaz de Integración" metatype="Interfaz de Integración" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_ApplicationInterface" baseStereotypes="ArchiMate3::ArchiMate_ApplicationInterface">
+			<Stereotype name="Interfaz de Integración" metatype="Interfaz de Integración" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_ApplicationInterface" baseStereotypes="Archimate2::ArchiMate_ApplicationInterface">
 				<AppliesTo>
 					<Apply type="Interface">
+						<Property name="_defaultDiagramType" value="ACH::Diagrama de Aplicaciones"/>
+						<Property name="_makeComposite" value="True"/>
 						<Property name="_tagGroupings" value="Patrón Composición=API-Webservice;Patrón Exposición=API-Webservice;Patrón Pass Through=API-Webservice;Patrón Wrapper=API-Webservice;Es Síncrono=API-Webservice;Patrón Integración Composición=Integración;Patrón Integración Orquestación=Integración;Patrón Integración Transformación=Integración;Patrón Integración Enrutamiento=Integración;Patrón Integración Adaptador-Conector=Integración;Patrón Integración Validación=Integración;Patrón Integración Enriquecimiento=Integración;Patrón Integración Batch Processing=Integración;Patrón Seguridad Gateway=Servicio de Seguridad;Patrón Seguridad Wrapper Seguro=Servicio de Seguridad;Patrón Seguridad Pass Through Seguro=Servicio de Seguridad;Patrón Seguridad Terminación TLS-mTLS=Servicio de Seguridad;Dominio=Servicio de Seguridad;Patrón Colas Punto a Punto=Servicio de Colas;Patrón Colas Publicador-Suscriptor=Servicio de Colas;Patrón Colas Request-Reply=Servicio de Colas;Patrón Colas Dead Letter Queue=Servicio de Colas;Patrón Colas Backout Queue=Servicio de Colas;Patrón Colas Priorización Mensajes=Servicio de Colas;Es Persistente=Servicio de Colas;Patrón STA MFT=Servicio Transferencia de Archivos;Patrón STA Intercambio Seguro Archivos=Servicio Transferencia de Archivos;Patrón STA Transferencia Programada=Servicio Transferencia de Archivos;Patrón STA Transferencia Basada en Eventos=Servicio Transferencia de Archivos;Patrón STA Automatización de Flujos de Archivos=Servicio Transferencia de Archivos;Patrón STA File Pickup / File Drop=Servicio Transferencia de Archivos;Patrón STA Distribución Multidestino=Servicio Transferencia de Archivos;Patrón STA Consolidación de Archivos=Servicio Transferencia de Archivos;Patrón STA Cifrado y Decifrado de Archivos=Servicio Transferencia de Archivos;Patrón STA Compresión y Descompresión=Servicio Transferencia de Archivos;Patrón STA Intercambio B2B de Archivos=Servicio Transferencia de Archivos;"/>
 						<Property name="_tagGroups" value="API-Webservice,Integración,Servicio de Seguridad,Servicio de Colas,Servicio Transferencia de Archivos"/>
 						<Property name="isIndirectlyInstantiated" value="true"/>
-						<Property name="_makeComposite" value="True"/>
-						<Property name="_defaultDiagramType" value="ACH::Diagrama de Aplicaciones"/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
 					<Tag name="Dominio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Endpoint" type="" description="" unit="" values="" default=""/>
 					<Tag name="Es Persistente" type="Boolean" description="" unit="" values="True,False" default=""/>
 					<Tag name="Es Síncrono" type="Boolean" description="" unit="" values="True,False" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="ID" type="" description="" unit="" values="" default=""/>
 					<Tag name="Patrón Colas Backout Queue" type="Boolean" description="" unit="" values="True,False" default=""/>
 					<Tag name="Patrón Colas Dead Letter Queue" type="Boolean" description="" unit="" values="True,False" default=""/>
 					<Tag name="Patrón Colas Priorización Mensajes" type="Boolean" description="" unit="" values="True,False" default=""/>
@@ -1697,17 +1782,14 @@ AAAAAAEAAQA+AAAAnAMAAAAA
 					<Tag name="Patrón STA Transferencia Programada" type="Boolean" description="" unit="" values="True,False" default=""/>
 					<Tag name="Patrón Wrapper" type="Boolean" description="" unit="" values="True,False" default=""/>
 					<Tag name="Tipo de Interfaz de Integración" type="" description="" unit="" values="" default=""/>
-					<Tag name="ID" type="" description="" unit="" values="" default=""/>
-					<Tag name="Endpoint" type="" description="" unit="" values="" default=""/>
-					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Interfaz de Integración Física" metatype="Interfaz de Integración Física" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_ApplicationInterface" baseStereotypes="ArchiMate3::ArchiMate_ApplicationInterface">
+			<Stereotype name="Interfaz de Integración Física" metatype="Interfaz de Integración Física" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_ApplicationInterface" baseStereotypes="Archimate2::ArchiMate_ApplicationInterface">
 				<AppliesTo>
 					<Apply type="Interface">
-						<Property name="isIndirectlyInstantiated" value="true"/>
-						<Property name="_makeComposite" value="True"/>
 						<Property name="_defaultDiagramType" value="ACH::Diagrama de Aplicaciones"/>
+						<Property name="_makeComposite" value="True"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
@@ -1717,7 +1799,7 @@ AAAAAAEAAQA+AAAAnAMAAAAA
 					<Tag name="Otra Herramienta Integración" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Línea de Negocio" metatype="Línea de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessCollaboration" baseStereotypes="ArchiMate3::ArchiMate_BusinessCollaboration">
+			<Stereotype name="Línea de Negocio" metatype="Línea de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_BusinessCollaboration" baseStereotypes="Archimate2::ArchiMate_BusinessCollaboration">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
@@ -1734,36 +1816,69 @@ AAAAAAEAAQA+AAAAnAMAAAAA
 					<Tag name="ID Lineamiento" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Marca" metatype="Marca" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Representation" baseStereotypes="ArchiMate3::ArchiMate_Representation">
+			<Stereotype name="Macroproceso" metatype="Macroproceso" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessProcess" baseStereotypes="ArchiMate3::ArchiMate_BusinessProcess">
+				<AppliesTo>
+					<Apply type="Activity">
+						<Property name="isReadOnly" value="false"/>
+						<Property name="isSingleExecution" value=""/>
+						<Property name="parameterName" value=""/>
+						<Property name="postcondition" value=""/>
+						<Property name="precondition" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Marca" metatype="Marca" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Representation" baseStereotypes="Archimate2::ArchiMate_Representation">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Middleware" metatype="Middleware" notes="" cx="0" cy="0" bgcolor="8781701" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_SystemSoftware" baseStereotypes="ArchiMate3::ArchiMate_SystemSoftware">
+			<Stereotype name="Middleware" metatype="Middleware" notes="" cx="0" cy="0" bgcolor="8781701" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_SystemSoftware" baseStereotypes="Archimate2::ArchiMate_SystemSoftware">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Motor base de datos" metatype="Motor base de datos" notes="" cx="0" cy="0" bgcolor="7995257" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_SystemSoftware" baseStereotypes="ArchiMate3::ArchiMate_SystemSoftware">
+			<Stereotype name="Motor base de datos" metatype="Motor base de datos" notes="" cx="0" cy="0" bgcolor="7995257" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_SystemSoftware" baseStereotypes="Archimate2::ArchiMate_SystemSoftware">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="Negocio" metatype="Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAubm5ZmhtYmNlpKSlwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAt7e3YmZsYneQYHONQ0lS
+d3h6wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAtLW1YWZsZXqUYHSNRVNl
+YHSNSU5Wrq6uwMDAwMDAwMDAwMDAwMDAwMDAwMDAsrKyYGRtoMHqeJCvSFdp
+YHSNYHSNVVxlXmNqsrKywMDAwMDAwMDAv7+/pqamlJSUYGdwosTtpMbwpMbw
+k7LYYnaPU1tkj63Sl7fdXmRsk5OUpqamv7+/hYOClGQzUkxGo8TupMbwocLr
+eZOxlrXbVFtjj63SmbngmbngmLjeQ0VbPD2pgoOGfnx7zIUtblc/mrripMbw
+do2sVml+PEZTU2R5lbXbmbngmbngkK7TQUN9P0Lre3t/fnx7zIUtpm4pb3+T
+pMbwocLrQ1FjkrDVgJu7fZi4mbngmbngYHSVNji+P0Lre3t/fnx7zIUty4Qt
+T0xJeJGweJGwPltuJ1dpLGF2Q2N4cIikcIikOT9eP0LqP0Lre3t/fnx7zIUt
+tncoU09Lp6enZWZnNbbdKpe3L6rONbfeZ2lqp6enTExWODvSP0Lre3t/hYSD
+cGlkjIuKt7e3wMDAVmx0OtP/K5y9GVtuOtP/WG55wMDAt7e3ioqNZWV0hISG
+wMDAwMDAwMDAwMDAwMDAV254OtP/GVlsK5y9OtP/WG95wMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAfICCNrriL6rNKpe3NrjffYGDwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAvb29fH+BV213V254fICCvr6+wMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
 				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAHpxEl1bqJAzowIAAIYHAAAHABEAc3RyLmRhdFVUDQAHEWiE
 ahFohGoRaIRqhVXbbtNAEJ3XIvEPVvLiSjQl5SIBBSlAKiGVUCHekXMh3ap1
 XduUtqgfmw/oP3DOjBfHXhu0ynp2dud25uymkFNJJJOVRHIByUkK6bc8lkf4
@@ -1790,14 +1905,14 @@ AAAA
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Objetivo" metatype="Objetivo" notes="" cx="0" cy="0" bgcolor="16761024" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Goal" baseStereotypes="ArchiMate3::ArchiMate_Goal">
+			<Stereotype name="Objetivo" metatype="Objetivo" notes="" cx="0" cy="0" bgcolor="16761024" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Goal" baseStereotypes="Archimate2::ArchiMate_Goal">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Objeto de Negocio" metatype="Objeto de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessObject" baseStereotypes="ArchiMate3::ArchiMate_BusinessObject">
+			<Stereotype name="Objeto de Negocio" metatype="Objeto de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_BusinessObject" baseStereotypes="Archimate2::ArchiMate_BusinessObject">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
@@ -1820,7 +1935,25 @@ AAAA
 					<Tag name="ID Principio" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Producto" metatype="Producto" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Product" baseStereotypes="ArchiMate3::ArchiMate_Product">
+			<Stereotype name="Proceso" metatype="Proceso" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessProcess" baseStereotypes="ArchiMate3::ArchiMate_BusinessProcess">
+				<AppliesTo>
+					<Apply type="Activity">
+						<Property name="isReadOnly" value="false"/>
+						<Property name="isSingleExecution" value=""/>
+						<Property name="parameterName" value=""/>
+						<Property name="postcondition" value=""/>
+						<Property name="precondition" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Alcance del proceso" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dueño de proceso" type="" description="" unit="" values="" default=""/>
+					<Tag name="Equipo relacionado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Objetivo del proceso" type="" description="" unit="" values="" default=""/>
+					<Tag name="Sponsor del proceso" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Producto" metatype="Producto" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Product" baseStereotypes="Archimate2::ArchiMate_Product">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
@@ -1884,7 +2017,15 @@ AAA=
 					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Resultado" metatype="Resultado" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessObject" baseStereotypes="ArchiMate3::ArchiMate_BusinessObject">
+			<Stereotype name="Requisito Arquitectónicamente Significativo" metatype="RAS" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Requirement"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ID RAS" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Resultado" metatype="Resultado" notes="" cx="0" cy="0" bgcolor="8240895" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_BusinessObject" baseStereotypes="Archimate2::ArchiMate_BusinessObject">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
@@ -1922,14 +2063,14 @@ AAA=
 					<Apply type="Risk"/>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Rol de Negocio" metatype="Rol de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessRole" baseStereotypes="ArchiMate3::ArchiMate_BusinessRole">
+			<Stereotype name="Rol de Negocio" metatype="Rol de Negocio" instanceType="Instancia Rol de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_BusinessRole" baseStereotypes="Archimate2::ArchiMate_BusinessRole">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Servicio" metatype="Servicio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessService" baseStereotypes="ArchiMate3::ArchiMate_BusinessService">
+			<Stereotype name="Servicio" metatype="Servicio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_BusinessService" baseStereotypes="Archimate2::ArchiMate_BusinessService">
 				<AppliesTo>
 					<Apply type="Activity">
 						<Property name="isReadOnly" value="false"/>
@@ -1944,18 +2085,19 @@ AAA=
 					<Tag name="Tipo Servicio" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Servicio de archivos" metatype="Servicio de archivos" notes="" cx="0" cy="0" bgcolor="7798646" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_SystemSoftware" baseStereotypes="ArchiMate3::ArchiMate_SystemSoftware">
+			<Stereotype name="Servicio de archivos" metatype="Servicio de archivos" notes="" cx="0" cy="0" bgcolor="7798646" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_SystemSoftware" baseStereotypes="Archimate2::ArchiMate_SystemSoftware">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Servidor" metatype="Servidor" notes="" cx="0" cy="0" bgcolor="12648384" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_Node" baseStereotypes="ArchiMate3::ArchiMate_Node">
+			<Stereotype name="Servidor" metatype="Servidor" notes="" cx="0" cy="0" bgcolor="12648384" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Node" baseStereotypes="Archimate2::ArchiMate_Node">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="_tagGroupings" value="Gerencia=Gestión;Ambiente=Entorno;Función=Entorno;Servicio=Entorno;Rol Servidor=Entorno;Nube=Ubicación;Datacenter=Ubicación;"/>
@@ -1964,6 +2106,7 @@ AAA=
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Almacenamiento" type="" description="" unit="" values="" default=""/>
 					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
 					<Tag name="Datacenter" type="" description="" unit="" values="" default=""/>
 					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
@@ -1972,17 +2115,16 @@ AAA=
 					<Tag name="Hostname" type="" description="" unit="" values="" default=""/>
 					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
 					<Tag name="IP Principal" type="" description="" unit="" values="" default=""/>
+					<Tag name="Memoria" type="" description="" unit="" values="" default=""/>
 					<Tag name="Nube" type="" description="" unit="" values="" default=""/>
+					<Tag name="Procesador" type="" description="" unit="" values="" default=""/>
 					<Tag name="Rol Servidor" type="" description="" unit="" values="" default=""/>
 					<Tag name="Servicio" type="" description="" unit="" values="" default=""/>
 					<Tag name="Sistema Operativo" type="" description="" unit="" values="" default=""/>
 					<Tag name="Tipo Servidor" type="" description="" unit="" values="" default=""/>
-					<Tag name="Procesador" type="" description="" unit="" values="" default=""/>
-					<Tag name="Memoria" type="" description="" unit="" values="" default=""/>
-					<Tag name="Almacenamiento" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Sistema" metatype="Sistema" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_SystemSoftware" baseStereotypes="ArchiMate3::ArchiMate_SystemSoftware">
+			<Stereotype name="Sistema" metatype="Sistema" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_SystemSoftware" baseStereotypes="Archimate2::ArchiMate_SystemSoftware">
 				<AppliesTo>
 					<Apply type="Class">
 						<Property name="isActive" value=""/>
@@ -2000,24 +2142,50 @@ AAA=
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Concepto de Arquitectura asociado" type="" description="" unit="" values="" default=""/>
 					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Tercero" metatype="Tercero" notes="" cx="0" cy="0" bgcolor="12582910" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessActor" baseStereotypes="ArchiMate3::ArchiMate_BusinessActor">
-				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIADKi/lxjb7b4zAEAADwFAAAHABEAc3RyLmRhdFVUDQAHVbFr
-alWxa2pVsWtqnVTbSsNAED3Pgv8Q2pcIom1FEMWHeqkvCqIFHyVtY7vSppqm
-Iohf5Cf4Nf0Tz8wkNpcGRIbszs7szJy5bBaYIMALQniYkXOIyH1gG1vcjfZJ
-HtrY43rBm096yyHmeYg5pvxiyhc8+/QhfmLqp6rx6H1FzmGkpyH5Fe86tfUo
-ldhdWgyJxeGG1gllOwUM95Qk6KVez3+j+ujgkLTLO2uujSO06OGEfNXLLdeo
-4KOlVtkqdnVWD5pHQqQ+o5RvVqvWSavmMMASz1oZj3EDSCUClUiFpF4RJY58
-QL3VRfYupYnizHu/o1bkAa3GvBeWsmhzz3PVWlSxHijWa0VnPfRSLAtiH3Bd
-z8orJdnMROQssxUkt7lOgvTwXZEvCrECZjaqePTRKFj0yctEyDqnri6nuozy
-WOv9lic9owkeNXPH2sp7OOXXUKtIvcU8FWNn9PZvy00y60tX+3KpnYiIesbK
-yXtbz4isIeUWRfLyyY+IQiZkoFp7q4Kpx6ksvq6MsjlMaBFpT5rcZRpCco1K
-xTPaJDPsZznsfZ1uQVfuguG2nMacDHvlllGS/lcE/SzVBCqz2V/q2f4/f83q
-i9n0WdcrHNeiauJ7Q8aferL1B1BLAQIXCxQAAAAIADKi/lxjb7b4zAEAADwF
-AAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAdVsWtqUEsFBgAAAAAB
-AAEAPgAAAAICAAAAAA==
+			<Stereotype name="Tercero" metatype="Tercero" instanceType="Instancia de Tercero" notes="" cx="0" cy="0" bgcolor="12582910" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAuLi4e3l5k5KRk5KRk5KRk5KRk5KRk5KRk5KRkY+O
+vr6+wMDAwMDAwMDAwMDAuLi4ZmJxfHqEwMDAwMDAurq6k5KRk5KRoJ+ewMDA
+q6uqjIqJurq6wMDAwMDAuLi4ZGFwXmHhgH6Furq6tbS0tbS0r6+vsbGxvLy8
+jIqJfnx6rKyrfHp4kI+OwMDAgX9+fXt+gn+CtbW1r66uoqGgoqGgoqGgpaWk
+tLS0lZSTxMC71MGow8C+i4qJubm5kZCPuLe3k5KRk5KRk5KRk5KRk5KRk5KR
+q6qqioiHuLe35cKM9sRk3sKZsK+vi4mIkZCPuLe3k5KRk5KRk5KRk5KRk5KR
+k5KRq6qqmZiXpqWk2sGh9MRs1MKpoJ+enJuakZCPwMDAwMDAwMDAwMDAvr6+
+vb29wMDAwMDAtbW1j46Ns7KywMDAs7Ozg4GAvb29kZCPwMDAwMDAwMDAlpWU
+YV1bbmpoiYeFvr6+wMDAqKenhoWDeHZ0iomIra2swMDAkZCPwMDAwMDAqaio
+ZGFeamZkhoSDY19ccG1rq6qqwMDAurq6mZiXwMDAwMDAwMDAkZCPwMDAurq6
+amZjbmtphIKBvr29i4qJdHFvmpmZwMDAurq6mZiXwMDAwMDAwMDAkZCPwMDA
+qqqqe3l3kpCQurq6wMDAs7OzgX59fHl2mZaSurq6mZiXwMDAwMDAwMDAkZCP
+tLOzUUxeg4GEwMDAlZOShIKBaWVjqqqpfnBhfm5cubm4mZiXwMDAwMDAwMDA
+kZCPwMDAg4GEVVKJlpWXo6KhbGlmrKurjYiDmnxLpaKgurq6mZiXwMDAwMDA
+wMDAkZCPwMDAv7+/dHF3UEtUqqqpvb29n56dblxFh393wMDAurq6mZiXwMDA
+wMDAwMDAkZCPvr6+wMDAvLy8qqqqwMDAwMDAwMDAqainu7u7wMDAs7Oyn56e
+wMDAwMDAwMDAuLe3j46Nk5KRk5KRk5KRk5KRk5KRk5KRk5KRk5KRk5KRkZCP
+vb29wMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAKSQK12qxbuxxQIAACgIAAAHABEAc3RyLmRhdFVUDQAHzkKk
+as5CpGrOQqRqnVXbbtNAEJ1nJP7BSl+MREJTLkIgHtKSIiQIEUTiETkX0kWN
+E2y3qor4Ij6Br8kH8A+cM7OL45tAaOX17OzO7Jnr5nIhiexkJZFsQDlJQX2T
+u3IHfxsPMCIZygDzS5z8rKecZFgvZCuX+DLwc6xj6KCeDPuXuhNB+x6Uk6Wu
+FqD3OOtUNgKXd48gsQAWJ28hXYB3r4LhAziFnHutZ39ujeVEHmPcx5mSGspT
+OYaG56CbWqaY04qOY5UKM+W6pD6qHQWQxrilfrLptRPvNSdzuZIv6pkI9yZC
+TyTKoYforxQcBzrBvvmF/xG4heI81P4eu+QnkFrj3KpmxRD/Q6rpiybWh4r1
+jaKzGEYeSw7sc8xlrnwFJ+RMCsos2wtt22omMIY3ijyv3JXAsmVDYyy9isQM
+NDOC8xZ7XTZ1WXSItVtvPdPDuJBParmDb1kPL/D1VCpVbRlW1bvDuP5vyTae
+xWWkcRlrJFKg3sBzrLcyRzivwLdbaFcMegkUzJC57lqtEtM5srJaXWGEPCwg
+kWpMjvBnNqxA9RoeD6ONZ9hPD7DPNLuJrh4Fw202rZEZVuVmUeH7CtFv/E6i
+PMv9K11b//lXq37Amhn8+kqedaI6kp8tFn/Xlc1m4SO18FTzPlQF40K8mbCX
+Oe93VjY5kaKldTvFfqt8i2Ikv3yciIi+p/y1roiy7B5Oa2+tviOa9juty1Jb
+3edtPX4qrBHKmHzARU12K71MK+lPrlnHrDJ62NARB+1jN+eJWCa6w57ZRyYw
+dkUtUtx3eg/ztURv1TOBVL1qmtjPFO3aY276yJDl/r2xfdap1VIGv5Nju5Tb
+ezl714w/Rs40b36NN2sq79CTmVMTzGPkVXfFzpViXELPZ6UG30V4X+kPIqe/
+b/C3Tj+o3F3axozmGeZeJnxl+77XhGj35QnydAddA8ysGuuof3sxylz/DVBL
+AQIXCxQAAAAIAKSQK12qxbuxxQIAACgIAAAHAAkAAAAAAAAAAAAAgAAAAABz
+dHIuZGF0VVQFAAfOQqRqUEsFBgAAAAABAAEAPgAAAPsCAAAAAA==
 </Image>
 				<AppliesTo>
 					<Apply type="Class">
@@ -2037,11 +2205,11 @@ AAEAPgAAAAICAAAAAA==
 	<Documentation id="0C205AE51F" name="ACH" version="1.0" notes="ACH"/>
 	<Content>
 		<Stereotypes>
-			<Stereotype name="Diagrama de Aplicaciones" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama de Actividades" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
-					<Apply type="Diagram_Logical">
+					<Apply type="Diagram_Activity">
 						<Property name="pdata" value="HideParents=1;"/>
-						<Property name="toolbox" value="ACH_Capa_de_Aplicaciones"/>
+						<Property name="toolbox" value="ACH_General"/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
@@ -2053,7 +2221,7 @@ AAEAPgAAAAICAAAAAA==
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Diagrama de Infraestructura" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama de Implementación" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="Diagram_Logical">
 						<Property name="pdata" value="HideParents=1;"/>
@@ -2077,6 +2245,14 @@ AAEAPgAAAAICAAAAAA==
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
+			<Stereotype name="Diagrama de Secuencia" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Diagram_Sequence">
+						<Property name="pdata" value="HideParents=1;"/>
+						<Property name="toolbox" value="ACH_General"/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
 			<Stereotype name="Diagrama de Seguridad" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="Diagram_Analysis">
@@ -2090,6 +2266,14 @@ AAEAPgAAAAICAAAAAA==
 					<Apply type="Diagram_Logical">
 						<Property name="pdata" value="HideParents=1;"/>
 						<Property name="toolbox" value="ACH_General"/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Diagrama Lógico de Soluciones" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Diagram_Logical">
+						<Property name="pdata" value="HideParents=1;"/>
+						<Property name="toolbox" value="ACH_Capa_de_Aplicaciones"/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
@@ -2166,7 +2350,7 @@ AAEAPgAAAAICAAAAAA==
 	<Documentation id="3FE0A06C22" name="ACH_General" version="1.0" alias="General" notes="Alias=General;"/>
 	<Content>
 		<Stereotypes>
-			<Stereotype name="Vista de Negocio" notes="" cx="313" cy="218" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Vista de Negocio" notes="" cx="313" cy="244" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="ToolboxPage"/>
 				</AppliesTo>
@@ -2176,26 +2360,32 @@ AAEAPgAAAAICAAAAAA==
 					<Tag name="ACH::Componente de Negocio(UML::Component)" type="" description="" unit="" values="" default="Componente de Negocio"/>
 					<Tag name="ACH::Estructura de Negocio(UML::Boundary)" type="" description="" unit="" values="" default="Estructura de Negocio"/>
 					<Tag name="ACH::Línea de Negocio(UML::Class)" type="" description="" unit="" values="" default="Línea de Negocio"/>
+					<Tag name="ACH::Macroproceso(UML::Activity)" type="" description="" unit="" values="" default="Macroproceso"/>
 					<Tag name="ACH::Marca(UML::Class)" type="" description="" unit="" values="" default="Marca"/>
 					<Tag name="ACH::Negocio(UML::Class)" type="" description="" unit="" values="" default="Negocio"/>
+					<Tag name="ACH::Proceso(UML::Activity)" type="" description="" unit="" values="" default="Proceso"/>
 					<Tag name="ACH::Producto(UML::Class)" type="" description="" unit="" values="" default="Producto"/>
+					<Tag name="ACH::Recurso TI(UMLPatternSilent)" type="" description="" unit="" values="" default="Recurso TI"/>
+					<Tag name="ACH::Recurso(UML::Class)" type="" description="" unit="" values="" default="Recurso"/>
+					<Tag name="ACH::Resultado(UML::Class)" type="" description="" unit="" values="" default="Resultado"/>
 					<Tag name="ACH::Rol de Negocio(UML::Class)" type="" description="" unit="" values="" default="Rol de Negocio"/>
 					<Tag name="ACH::Servicio(UML::Activity)" type="" description="" unit="" values="" default="Servicio"/>
 					<Tag name="ACH::Tercero(UML::Class)" type="" description="" unit="" values="" default="Tercero"/>
-					<Tag name="ACH::Resultado(UML::Class)" type="" description="" unit="" values="" default="Resultado"/>
-					<Tag name="ACH::Recurso(UML::Class)" type="" description="" unit="" values="" default="Recurso"/>
-					<Tag name="ACH::Recurso TI(UMLPatternSilent)" type="" description="" unit="" values="" default="Recurso TI"/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Vista Lógica de Solución" notes="" cx="281" cy="127" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Vista Lógica de Solución" notes="" cx="325" cy="179" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="ToolboxPage"/>
 				</AppliesTo>
 				<TaggedValues>
 					<Tag name="ACH::Aplicación(UML::Component)" type="" description="" unit="" values="" default="Aplicación"/>
 					<Tag name="ACH::Base de datos lógica(UML::Class)" type="" description="" unit="" values="" default="Base de Datos Lógica"/>
+					<Tag name="ACH::Decisión de Arquitectura(UML::Feature)" type="" description="" unit="" values="" default="Decisión de Arquitectura"/>
 					<Tag name="ACH::Interfaz de Integración(UML::Interface)" type="" description="" unit="" values="" default="Interfaz de Integración"/>
+					<Tag name="ACH::Lineamiento de Arquitectura(UML::Requirement)" type="" description="" unit="" values="" default="Lineamiento de Arquitectura"/>
+					<Tag name="ACH::Principio de Arquitectura(UML::Feature)" type="" description="" unit="" values="" default="Principio de Arquitectura"/>
 					<Tag name="ACH::Repositorio lógico(UML::Class)" type="" description="" unit="" values="" default="Repositorio Lógico"/>
+					<Tag name="ACH::Requisito Arquitectónicamente Significativo(UML::Requirement)" type="" description="" unit="" values="" default="RAS"/>
 					<Tag name="ACH::Sistema(UML::Class)" type="" description="" unit="" values="" default="Sistema"/>
 					<Tag name="ACH::Solución(UML::Component)" type="" description="" unit="" values="" default="Solución"/>
 					<Tag name="UML::Component" type="" description="" unit="" values="" default="Componente"/>
@@ -2207,8 +2397,8 @@ AAEAPgAAAAICAAAAAA==
 				</AppliesTo>
 				<TaggedValues>
 					<Tag name="ACH::Asociación(UML::Association)" type="" description="" unit="" values="" default="Asociación"/>
-					<Tag name="ACH::Integración(UML::Assembly)" type="" description="" unit="" values="" default="Integración"/>
 					<Tag name="ACH::Canal(UML::Association)" type="" description="" unit="" values="" default="Canal"/>
+					<Tag name="ACH::Integración(UML::Assembly)" type="" description="" unit="" values="" default="Integración"/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="Vista de Datos" notes="" cx="270" cy="114" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
@@ -2244,7 +2434,6 @@ AAEAPgAAAAICAAAAAA==
 					<Tag name="ACH::Appliance(UML::Class)" type="" description="" unit="" values="" default="Appliance"/>
 					<Tag name="ACH::Balanceador(UML::Class)" type="" description="" unit="" values="" default="Balanceador"/>
 					<Tag name="ACH::Base de datos física(UML::Class)" type="" description="" unit="" values="" default="Base de datos física"/>
-					<Tag name="UML::Component" type="" description="" unit="" values="" default="Componente"/>
 					<Tag name="ACH::Dispositivo(UML::Class)" type="" description="" unit="" values="" default="Dispositivo"/>
 					<Tag name="ACH::Elemento de Nube(UML::Class)" type="" description="" unit="" values="" default="Elemento de Nube"/>
 					<Tag name="ACH::Entorno Ejecucion Nube(UML::ExecutionEnvironment)" type="" description="" unit="" values="" default="Entorno de ejecución Nube"/>
@@ -2254,6 +2443,7 @@ AAEAPgAAAAICAAAAAA==
 					<Tag name="ACH::Motor base de datos(UML::Class)" type="" description="" unit="" values="" default="Motor base de datos"/>
 					<Tag name="ACH::Servicio de archivos(UML::Class)" type="" description="" unit="" values="" default="Servicio de archivos"/>
 					<Tag name="ACH::Servidor(UML::Class)" type="" description="" unit="" values="" default="Servidor"/>
+					<Tag name="UML::Component" type="" description="" unit="" values="" default="Componente"/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="ACH AWS" notes="" cx="378" cy="855" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
@@ -2261,12 +2451,13 @@ AAEAPgAAAAICAAAAAA==
 					<Apply type="ToolboxPage"/>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="AWS_Arquesoft::AWS-AZ(UML::Requirement)" type="" description="" unit="" values="" default="Availability Zone"/>
+					<Tag name="AWS_Arquesoft::AWS-Region(UML::Requirement)" type="" description="" unit="" values="" default="Region"/>
+					<Tag name="AWS_Arquesoft::AWS Account(UML::Requirement)" type="" description="" unit="" values="" default="AWS Account"/>
 					<Tag name="AWS_Arquesoft::AWS ACM Certificate(UML::Requirement)" type="" description="" unit="" values="" default="ACM Certificate"/>
 					<Tag name="AWS_Arquesoft::AWS API Gateway(UML::Requirement)" type="" description="" unit="" values="" default="API Gateway"/>
 					<Tag name="AWS_Arquesoft::AWS Aurora Database(UML::Requirement)" type="" description="" unit="" values="" default="Aurora Database"/>
 					<Tag name="AWS_Arquesoft::AWS Auto Scaling Group(UML::Requirement)" type="" description="" unit="" values="" default="Auto Scaling Group"/>
-					<Tag name="AWS_Arquesoft::AWS-AZ(UML::Requirement)" type="" description="" unit="" values="" default="Availability Zone"/>
-					<Tag name="AWS_Arquesoft::AWS Account(UML::Requirement)" type="" description="" unit="" values="" default="AWS Account"/>
 					<Tag name="AWS_Arquesoft::AWS CloudFront Distribution(UML::Requirement)" type="" description="" unit="" values="" default="CloudFront Distribution"/>
 					<Tag name="AWS_Arquesoft::AWS CloudTrail(UML::Requirement)" type="" description="" unit="" values="" default="CloudTrail"/>
 					<Tag name="AWS_Arquesoft::AWS CodeBuild Project(UML::Requirement)" type="" description="" unit="" values="" default="CodeBuild Project"/>
@@ -2279,9 +2470,9 @@ AAEAPgAAAAICAAAAAA==
 					<Tag name="AWS_Arquesoft::AWS ECS Cluster(UML::Requirement)" type="" description="" unit="" values="" default="ECS Cluster"/>
 					<Tag name="AWS_Arquesoft::AWS EFS Access Point(UML::Requirement)" type="" description="" unit="" values="" default="EFS Access Point"/>
 					<Tag name="AWS_Arquesoft::AWS EFS Filesystem(UML::Requirement)" type="" description="" unit="" values="" default="EFS Filesystem"/>
-					<Tag name="AWS_Arquesoft::AWS EKS(UML::Requirement)" type="" description="" unit="" values="" default="EKS"/>
 					<Tag name="AWS_Arquesoft::AWS EKS Cluster(UML::Requirement)" type="" description="" unit="" values="" default="EKS Cluster"/>
 					<Tag name="AWS_Arquesoft::AWS EKS Container(UML::Requirement)" type="" description="" unit="" values="" default="EKS Container"/>
+					<Tag name="AWS_Arquesoft::AWS EKS(UML::Requirement)" type="" description="" unit="" values="" default="EKS"/>
 					<Tag name="AWS_Arquesoft::AWS Elastic IP Address(UML::Requirement)" type="" description="" unit="" values="" default="Elastic IP Address"/>
 					<Tag name="AWS_Arquesoft::AWS Event Bridge(UML::Requirement)" type="" description="" unit="" values="" default="Event Bridge"/>
 					<Tag name="AWS_Arquesoft::AWS Event Bus(UML::Requirement)" type="" description="" unit="" values="" default="Event Bus"/>
@@ -2300,17 +2491,15 @@ AAEAPgAAAAICAAAAAA==
 					<Tag name="AWS_Arquesoft::AWS Pod(UML::Requirement)" type="" description="" unit="" values="" default="Pod"/>
 					<Tag name="AWS_Arquesoft::AWS PostgreSQL Instance(UML::Requirement)" type="" description="" unit="" values="" default="PostgreSQL Instance"/>
 					<Tag name="AWS_Arquesoft::AWS RDS Cluster(UML::Requirement)" type="" description="" unit="" values="" default="RDS Cluster"/>
-					<Tag name="AWS_Arquesoft::AWS RestApi(UML::Requirement)" type="" description="" unit="" values="" default="Rest API"/>
-					<Tag name="AWS_Arquesoft::AWS VPN(UML::Requirement)" type="" description="" unit="" values="" default="VPN"/>
 					<Tag name="AWS_Arquesoft::AWS RDS Instance(UML::Requirement)" type="" description="" unit="" values="" default="RDS Instance"/>
 					<Tag name="AWS_Arquesoft::AWS RDS Security Group(UML::Requirement)" type="" description="" unit="" values="" default="RDS Security Group"/>
-					<Tag name="AWS_Arquesoft::AWS-Region(UML::Requirement)" type="" description="" unit="" values="" default="Region"/>
+					<Tag name="AWS_Arquesoft::AWS RestApi(UML::Requirement)" type="" description="" unit="" values="" default="Rest API"/>
 					<Tag name="AWS_Arquesoft::AWS Route Table(UML::Requirement)" type="" description="" unit="" values="" default="Route Table"/>
+					<Tag name="AWS_Arquesoft::AWS S3 Access Point(UML::Requirement)" type="" description="" unit="" values="" default="S3 Access Point"/>
 					<Tag name="AWS_Arquesoft::AWS S3 Bucket(UML::Requirement)" type="" description="" unit="" values="" default="S3 Bucket"/>
 					<Tag name="AWS_Arquesoft::AWS Secret(UML::Requirement)" type="" description="" unit="" values="" default="Secret"/>
 					<Tag name="AWS_Arquesoft::AWS Security Group(UML::Requirement)" type="" description="" unit="" values="" default="Security Group"/>
 					<Tag name="AWS_Arquesoft::AWS SNS Topic(UML::Requirement)" type="" description="" unit="" values="" default="SNS Topic"/>
-					<Tag name="AWS_Arquesoft::AWS S3 Access Point(UML::Requirement)" type="" description="" unit="" values="" default="S3 Access Point"/>
 					<Tag name="AWS_Arquesoft::AWS SQS Queue(UML::Requirement)" type="" description="" unit="" values="" default="SQS Queue"/>
 					<Tag name="AWS_Arquesoft::AWS Statemachine(UML::Requirement)" type="" description="" unit="" values="" default="Statemachine"/>
 					<Tag name="AWS_Arquesoft::AWS Subnet(UML::Requirement)" type="" description="" unit="" values="" default="Subnet"/>
@@ -2318,9 +2507,10 @@ AAEAPgAAAAICAAAAAA==
 					<Tag name="AWS_Arquesoft::AWS Transit Gateway(UML::Requirement)" type="" description="" unit="" values="" default="Transit Gateway"/>
 					<Tag name="AWS_Arquesoft::AWS UserPool(UML::Requirement)" type="" description="" unit="" values="" default="User Pool"/>
 					<Tag name="AWS_Arquesoft::AWS Volume(UML::Requirement)" type="" description="" unit="" values="" default="Volume"/>
-					<Tag name="AWS_Arquesoft::AWS VPC(UML::Requirement)" type="" description="" unit="" values="" default="VPC"/>
-					<Tag name="AWS_Arquesoft::AWS VPC Endpoint(UML::Requirement)" type="" description="" unit="" values="" default="VPC Endpoint"/>
 					<Tag name="AWS_Arquesoft::AWS VPC Endpoint Service(UML::Requirement)" type="" description="" unit="" values="" default="VPC Endpoint Service"/>
+					<Tag name="AWS_Arquesoft::AWS VPC Endpoint(UML::Requirement)" type="" description="" unit="" values="" default="VPC Endpoint"/>
+					<Tag name="AWS_Arquesoft::AWS VPC(UML::Requirement)" type="" description="" unit="" values="" default="VPC"/>
+					<Tag name="AWS_Arquesoft::AWS VPN(UML::Requirement)" type="" description="" unit="" values="" default="VPN"/>
 					<Tag name="AWS_Arquesoft::AWS WAF(UML::Requirement)" type="" description="" unit="" values="" default="WAF"/>
 					<Tag name="AWS_Arquesoft::AWS WebACL(UML::Requirement)" type="" description="" unit="" values="" default="Web ACL"/>
 					<Tag name="AWS_Arquesoft::AWS WorkGroup(UML::Requirement)" type="" description="" unit="" values="" default="WorkGroup"/>
@@ -2524,25 +2714,38 @@ AAEAPgAAAAICAAAAAA==
 	<Documentation id="F5E3CDCCDA" name="ACH_Capa_de_Negocio" version="1.0" alias="Vista de Negocio" notes="Alias=Vista de Negocio;"/>
 	<Content>
 		<Stereotypes>
-			<Stereotype name="Vista de Negocio" notes="" cx="348" cy="231" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Vista de Negocio" notes="" cx="348" cy="244" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="ToolboxPage"/>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="ACH::Canal(UML::Interface)" type="" description="" unit="" values="" default="Canal"/>
 					<Tag name="ACH::Capacidad(UML::Class)" type="" description="" unit="" values="" default="Capacidad"/>
 					<Tag name="ACH::Cliente(UML::Class)" type="" description="" unit="" values="" default="Cliente"/>
 					<Tag name="ACH::Componente de Negocio(UML::Component)" type="" description="" unit="" values="" default="Componente de Negocio"/>
 					<Tag name="ACH::Estructura de Negocio(UML::Boundary)" type="" description="" unit="" values="" default="Estructura de Negocio"/>
 					<Tag name="ACH::Línea de Negocio(UML::Class)" type="" description="" unit="" values="" default="Línea de Negocio"/>
+					<Tag name="ACH::Macroproceso(UML::Activity)" type="" description="" unit="" values="" default="Macroproceso"/>
 					<Tag name="ACH::Marca(UML::Class)" type="" description="" unit="" values="" default="Marca"/>
 					<Tag name="ACH::Negocio(UML::Class)" type="" description="" unit="" values="" default="Negocio"/>
+					<Tag name="ACH::Proceso(UML::Activity)" type="" description="" unit="" values="" default="Proceso"/>
 					<Tag name="ACH::Producto(UML::Class)" type="" description="" unit="" values="" default="Producto"/>
+					<Tag name="ACH::Recurso TI(UMLPatternSilent)" type="" description="" unit="" values="" default="Recurso TI"/>
+					<Tag name="ACH::Recurso(UML::Class)" type="" description="" unit="" values="" default="Recurso"/>
+					<Tag name="ACH::Resultado(UML::Class)" type="" description="" unit="" values="" default="Resultado"/>
+					<Tag name="ACH::Rol de Negocio(UML::Class)" type="" description="" unit="" values="" default="Rol de Negocio"/>
 					<Tag name="ACH::Servicio(UML::Activity)" type="" description="" unit="" values="" default="Servicio"/>
 					<Tag name="ACH::Tercero(UML::Class)" type="" description="" unit="" values="" default="Tercero"/>
-					<Tag name="ACH::Resultado(UML::Class)" type="" description="" unit="" values="" default="Resultado"/>
-					<Tag name="ACH::Recurso(UML::Class)" type="" description="" unit="" values="" default="Recurso"/>
-					<Tag name="ACH::Recurso TI(UMLPatternSilent)" type="" description="" unit="" values="" default="Recurso TI"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Vista Motivacional" notes="" cx="218" cy="88" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ACH::Direccionador(UML::Class)" type="" description="" unit="" values="" default="Direccionador"/>
+					<Tag name="ACH::Evaluación(UML::Class)" type="" description="" unit="" values="" default="Evaluación"/>
+					<Tag name="ACH::Interesado(UML::Class)" type="" description="" unit="" values="" default="Interesado"/>
+					<Tag name="ACH::Objetivo(UML::Class)" type="" description="" unit="" values="" default="Objetivo"/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="Conectores" notes="" cx="219" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
@@ -2551,7 +2754,8 @@ AAEAPgAAAAICAAAAAA==
 				</AppliesTo>
 				<TaggedValues>
 					<Tag name="ACH::Asociación(UML::Association)" type="" description="" unit="" values="" default="Asociación"/>
-					<Tag name="ACH::Tipo Canal(UML::Association)" type="" description="" unit="" values="" default="Tipo Canal"/>
+					<Tag name="ACH::Canal(UML::Association)" type="" description="" unit="" values="" default="Canal"/>
+					<Tag name="ACH::Integración(UML::Assembly)" type="" description="" unit="" values="" default="Integración"/>
 				</TaggedValues>
 			</Stereotype>
 		</Stereotypes>
