@@ -3,47 +3,6 @@
 	<Documentation id="B161682577" name="ACH_Nubes" version="1.0" alias="Nubes" notes="Alias=Nubes;"/>
 	<Content>
 		<Stereotypes>
-			<Stereotype name="ACH OCI" notes="" cx="382" cy="478" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
-				<AppliesTo>
-					<Apply type="ToolboxPage"/>
-				</AppliesTo>
-				<TaggedValues>
-					<Tag name="OCI_Arquesoft::OCI API Gateway(UML::Requirement)" type="" description="" unit="" values="" default="API Gateway"/>
-					<Tag name="OCI_Arquesoft::OCI Autonomous Database(UML::Requirement)" type="" description="" unit="" values="" default="Autonomous Database"/>
-					<Tag name="OCI_Arquesoft::OCI Availability Domain(UML::Requirement)" type="" description="" unit="" values="" default="Availability Domain"/>
-					<Tag name="OCI_Arquesoft::OCI Boot Volume(UML::Requirement)" type="" description="" unit="" values="" default="Boot Volume"/>
-					<Tag name="OCI_Arquesoft::OCI Bucket(UML::Requirement)" type="" description="" unit="" values="" default="Bucket"/>
-					<Tag name="OCI_Arquesoft::OCI Cluster(UML::Requirement)" type="" description="" unit="" values="" default="Cluster"/>
-					<Tag name="OCI_Arquesoft::OCI Compartment(UML::Requirement)" type="" description="" unit="" values="" default="Compartment"/>
-					<Tag name="OCI_Arquesoft::OCI DB System(UML::Requirement)" type="" description="" unit="" values="" default="DB System"/>
-					<Tag name="OCI_Arquesoft::OCI DNS Zone(UML::Requirement)" type="" description="" unit="" values="" default="DNS Zone"/>
-					<Tag name="OCI_Arquesoft::OCI DRG(UML::Requirement)" type="" description="" unit="" values="" default="DRG"/>
-					<Tag name="OCI_Arquesoft::OCI File System(UML::Requirement)" type="" description="" unit="" values="" default="File System"/>
-					<Tag name="OCI_Arquesoft::OCI Firewall(UML::Requirement)" type="" description="" unit="" values="" default="Firewall"/>
-					<Tag name="OCI_Arquesoft::OCI Gateway(UML::Requirement)" type="" description="" unit="" values="" default="Gateway"/>
-					<Tag name="OCI_Arquesoft::OCI Image(UML::Requirement)" type="" description="" unit="" values="" default="Image"/>
-					<Tag name="OCI_Arquesoft::OCI Instance Pool(UML::Requirement)" type="" description="" unit="" values="" default="Instance Pool"/>
-					<Tag name="OCI_Arquesoft::OCI Instance(UML::Requirement)" type="" description="" unit="" values="" default="Instance"/>
-					<Tag name="OCI_Arquesoft::OCI IP Sec Connection(UML::Requirement)" type="" description="" unit="" values="" default="IP Sec Connection"/>
-					<Tag name="OCI_Arquesoft::OCI Load Balancer(UML::Requirement)" type="" description="" unit="" values="" default="Load Balancer"/>
-					<Tag name="OCI_Arquesoft::OCI Network Security Group(UML::Requirement)" type="" description="" unit="" values="" default="Network Security Group"/>
-					<Tag name="OCI_Arquesoft::OCI No SQL Table(UML::Requirement)" type="" description="" unit="" values="" default="No SQL Table"/>
-					<Tag name="OCI_Arquesoft::OCI Node Pool(UML::Requirement)" type="" description="" unit="" values="" default="Node Pool"/>
-					<Tag name="OCI_Arquesoft::OCI Private IP(UML::Requirement)" type="" description="" unit="" values="" default="Private IP"/>
-					<Tag name="OCI_Arquesoft::OCI Public IP(UML::Requirement)" type="" description="" unit="" values="" default="Public IP"/>
-					<Tag name="OCI_Arquesoft::OCI Queue(UML::Requirement)" type="" description="" unit="" values="" default="Queue"/>
-					<Tag name="OCI_Arquesoft::OCI SDDCS(UML::Requirement)" type="" description="" unit="" values="" default="SDDCS"/>
-					<Tag name="OCI_Arquesoft::OCI Security List(UML::Requirement)" type="" description="" unit="" values="" default="Security List"/>
-					<Tag name="OCI_Arquesoft::OCI Stream(UML::Requirement)" type="" description="" unit="" values="" default="Stream"/>
-					<Tag name="OCI_Arquesoft::OCI Subnet(UML::Requirement)" type="" description="" unit="" values="" default="Subnet"/>
-					<Tag name="OCI_Arquesoft::OCI Vault(UML::Requirement)" type="" description="" unit="" values="" default="Vault"/>
-					<Tag name="OCI_Arquesoft::OCI VCN(UML::Requirement)" type="" description="" unit="" values="" default="VCN"/>
-					<Tag name="OCI_Arquesoft::OCI Virtual Machine(UML::Requirement)" type="" description="" unit="" values="" default="Virtual Machine"/>
-					<Tag name="OCI_Arquesoft::OCI VNIC(UML::Requirement)" type="" description="" unit="" values="" default="VNIC"/>
-					<Tag name="OCI_Arquesoft::OCI Volume(UML::Requirement)" type="" description="" unit="" values="" default="Volume"/>
-					<Tag name="OCI_Arquesoft::OCI VPN Gateway(UML::Requirement)" type="" description="" unit="" values="" default="VPN Gateway"/>
-				</TaggedValues>
-			</Stereotype>
 			<Stereotype name="ACH AWS" notes="" cx="378" cy="855" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="ToolboxPage"/>
@@ -114,33 +73,45 @@
 					<Tag name="AWS_Arquesoft::AWS WorkGroup(UML::Requirement)" type="" description="" unit="" values="" default="WorkGroup"/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="ACH GCP" notes="" cx="378" cy="322" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="ACH OCI" notes="" cx="382" cy="478" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="ToolboxPage"/>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="GCP_Arquesoft::GCP Apigee(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Apigee"/>
-					<Tag name="GCP_Arquesoft::GCP BigQuery(UML::Requirement)" type="" description="" unit="" values="" default="Google BigQuery"/>
-					<Tag name="GCP_Arquesoft::GCP CDN(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud CDN"/>
-					<Tag name="GCP_Arquesoft::GCP Compute Engine(UML::Requirement)" type="" description="" unit="" values="" default="Google Compute Engine"/>
-					<Tag name="GCP_Arquesoft::GCP Dataflow(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Dataflow"/>
-					<Tag name="GCP_Arquesoft::GCP Datastore(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Datastore"/>
-					<Tag name="GCP_Arquesoft::GCP DNS(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud DNS"/>
-					<Tag name="GCP_Arquesoft::GCP External IP(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud External IP"/>
-					<Tag name="GCP_Arquesoft::GCP Filestore(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Filestore"/>
-					<Tag name="GCP_Arquesoft::GCP Firestore(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Firestore"/>
-					<Tag name="GCP_Arquesoft::GCP Firewall Rule(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Firewall Rule"/>
-					<Tag name="GCP_Arquesoft::GCP Function(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Function"/>
-					<Tag name="GCP_Arquesoft::GCP IAM(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud IAM"/>
-					<Tag name="GCP_Arquesoft::GCP Key Management Service(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Key Management Service"/>
-					<Tag name="GCP_Arquesoft::GCP Kubernetes Engine(UML::Requirement)" type="" description="" unit="" values="" default="Google Kubernetes Engine"/>
-					<Tag name="GCP_Arquesoft::GCP Load Balancing(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Load Balancing"/>
-					<Tag name="GCP_Arquesoft::GCP NAT(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud NAT"/>
-					<Tag name="GCP_Arquesoft::GCP Persistent Disk(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Persistent Disk"/>
-					<Tag name="GCP_Arquesoft::GCP PubSub(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Pub/Sub"/>
-					<Tag name="GCP_Arquesoft::GCP SQL(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud SQL"/>
-					<Tag name="GCP_Arquesoft::GCP VPC(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Virtual Private Cloud"/>
-					<Tag name="GCP_Arquesoft::GCP VPN(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud VPN"/>
+					<Tag name="OCI_Arquesoft::OCI API Gateway(UML::Requirement)" type="" description="" unit="" values="" default="API Gateway"/>
+					<Tag name="OCI_Arquesoft::OCI Autonomous Database(UML::Requirement)" type="" description="" unit="" values="" default="Autonomous Database"/>
+					<Tag name="OCI_Arquesoft::OCI Availability Domain(UML::Requirement)" type="" description="" unit="" values="" default="Availability Domain"/>
+					<Tag name="OCI_Arquesoft::OCI Boot Volume(UML::Requirement)" type="" description="" unit="" values="" default="Boot Volume"/>
+					<Tag name="OCI_Arquesoft::OCI Bucket(UML::Requirement)" type="" description="" unit="" values="" default="Bucket"/>
+					<Tag name="OCI_Arquesoft::OCI Cluster(UML::Requirement)" type="" description="" unit="" values="" default="Cluster"/>
+					<Tag name="OCI_Arquesoft::OCI Compartment(UML::Requirement)" type="" description="" unit="" values="" default="Compartment"/>
+					<Tag name="OCI_Arquesoft::OCI DB System(UML::Requirement)" type="" description="" unit="" values="" default="DB System"/>
+					<Tag name="OCI_Arquesoft::OCI DNS Zone(UML::Requirement)" type="" description="" unit="" values="" default="DNS Zone"/>
+					<Tag name="OCI_Arquesoft::OCI DRG(UML::Requirement)" type="" description="" unit="" values="" default="DRG"/>
+					<Tag name="OCI_Arquesoft::OCI File System(UML::Requirement)" type="" description="" unit="" values="" default="File System"/>
+					<Tag name="OCI_Arquesoft::OCI Firewall(UML::Requirement)" type="" description="" unit="" values="" default="Firewall"/>
+					<Tag name="OCI_Arquesoft::OCI Gateway(UML::Requirement)" type="" description="" unit="" values="" default="Gateway"/>
+					<Tag name="OCI_Arquesoft::OCI Image(UML::Requirement)" type="" description="" unit="" values="" default="Image"/>
+					<Tag name="OCI_Arquesoft::OCI Instance Pool(UML::Requirement)" type="" description="" unit="" values="" default="Instance Pool"/>
+					<Tag name="OCI_Arquesoft::OCI Instance(UML::Requirement)" type="" description="" unit="" values="" default="Instance"/>
+					<Tag name="OCI_Arquesoft::OCI IP Sec Connection(UML::Requirement)" type="" description="" unit="" values="" default="IP Sec Connection"/>
+					<Tag name="OCI_Arquesoft::OCI Load Balancer(UML::Requirement)" type="" description="" unit="" values="" default="Load Balancer"/>
+					<Tag name="OCI_Arquesoft::OCI Network Security Group(UML::Requirement)" type="" description="" unit="" values="" default="Network Security Group"/>
+					<Tag name="OCI_Arquesoft::OCI No SQL Table(UML::Requirement)" type="" description="" unit="" values="" default="No SQL Table"/>
+					<Tag name="OCI_Arquesoft::OCI Node Pool(UML::Requirement)" type="" description="" unit="" values="" default="Node Pool"/>
+					<Tag name="OCI_Arquesoft::OCI Private IP(UML::Requirement)" type="" description="" unit="" values="" default="Private IP"/>
+					<Tag name="OCI_Arquesoft::OCI Public IP(UML::Requirement)" type="" description="" unit="" values="" default="Public IP"/>
+					<Tag name="OCI_Arquesoft::OCI Queue(UML::Requirement)" type="" description="" unit="" values="" default="Queue"/>
+					<Tag name="OCI_Arquesoft::OCI SDDCS(UML::Requirement)" type="" description="" unit="" values="" default="SDDCS"/>
+					<Tag name="OCI_Arquesoft::OCI Security List(UML::Requirement)" type="" description="" unit="" values="" default="Security List"/>
+					<Tag name="OCI_Arquesoft::OCI Stream(UML::Requirement)" type="" description="" unit="" values="" default="Stream"/>
+					<Tag name="OCI_Arquesoft::OCI Subnet(UML::Requirement)" type="" description="" unit="" values="" default="Subnet"/>
+					<Tag name="OCI_Arquesoft::OCI Vault(UML::Requirement)" type="" description="" unit="" values="" default="Vault"/>
+					<Tag name="OCI_Arquesoft::OCI VCN(UML::Requirement)" type="" description="" unit="" values="" default="VCN"/>
+					<Tag name="OCI_Arquesoft::OCI Virtual Machine(UML::Requirement)" type="" description="" unit="" values="" default="Virtual Machine"/>
+					<Tag name="OCI_Arquesoft::OCI VNIC(UML::Requirement)" type="" description="" unit="" values="" default="VNIC"/>
+					<Tag name="OCI_Arquesoft::OCI Volume(UML::Requirement)" type="" description="" unit="" values="" default="Volume"/>
+					<Tag name="OCI_Arquesoft::OCI VPN Gateway(UML::Requirement)" type="" description="" unit="" values="" default="VPN Gateway"/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="ACH Azure" notes="" cx="406" cy="881" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
@@ -213,6 +184,45 @@
 					<Tag name="Microsoft.Network::virtualNetwork(UML::Requirement)" type="" description="" unit="" values="" default="VirtualNetwork"/>
 					<Tag name="Microsoft.Network::virtualWan(UML::Requirement)" type="" description="" unit="" values="" default="VirtualWan"/>
 					<Tag name="Microsoft.Network::frontWebAppFirePol(UML::Requirement)" type="" description="" unit="" values="" default="WAFPolicy"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="ACH GCP" notes="" cx="378" cy="322" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="GCP_Arquesoft::GCP Apigee(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Apigee"/>
+					<Tag name="GCP_Arquesoft::GCP BigQuery(UML::Requirement)" type="" description="" unit="" values="" default="Google BigQuery"/>
+					<Tag name="GCP_Arquesoft::GCP CDN(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud CDN"/>
+					<Tag name="GCP_Arquesoft::GCP Compute Engine(UML::Requirement)" type="" description="" unit="" values="" default="Google Compute Engine"/>
+					<Tag name="GCP_Arquesoft::GCP Dataflow(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Dataflow"/>
+					<Tag name="GCP_Arquesoft::GCP Datastore(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Datastore"/>
+					<Tag name="GCP_Arquesoft::GCP DNS(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud DNS"/>
+					<Tag name="GCP_Arquesoft::GCP External IP(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud External IP"/>
+					<Tag name="GCP_Arquesoft::GCP Filestore(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Filestore"/>
+					<Tag name="GCP_Arquesoft::GCP Firestore(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Firestore"/>
+					<Tag name="GCP_Arquesoft::GCP Firewall Rule(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Firewall Rule"/>
+					<Tag name="GCP_Arquesoft::GCP Function(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Function"/>
+					<Tag name="GCP_Arquesoft::GCP IAM(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud IAM"/>
+					<Tag name="GCP_Arquesoft::GCP Key Management Service(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Key Management Service"/>
+					<Tag name="GCP_Arquesoft::GCP Kubernetes Engine(UML::Requirement)" type="" description="" unit="" values="" default="Google Kubernetes Engine"/>
+					<Tag name="GCP_Arquesoft::GCP Load Balancing(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Load Balancing"/>
+					<Tag name="GCP_Arquesoft::GCP NAT(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud NAT"/>
+					<Tag name="GCP_Arquesoft::GCP Persistent Disk(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Persistent Disk"/>
+					<Tag name="GCP_Arquesoft::GCP PubSub(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Pub/Sub"/>
+					<Tag name="GCP_Arquesoft::GCP SQL(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud SQL"/>
+					<Tag name="GCP_Arquesoft::GCP VPC(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud Virtual Private Cloud"/>
+					<Tag name="GCP_Arquesoft::GCP VPN(UML::Requirement)" type="" description="" unit="" values="" default="Google Cloud VPN"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Conectores" notes="" cx="219" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ACH::Asociación(UML::Association)" type="" description="" unit="" values="" default="Asociación"/>
+					<Tag name="ACH::Integración(UML::Assembly)" type="" description="" unit="" values="" default="Integración"/>
+					<Tag name="ACH::Canal(UML::Association)" type="" description="" unit="" values="" default="Canal"/>
 				</TaggedValues>
 			</Stereotype>
 		</Stereotypes>

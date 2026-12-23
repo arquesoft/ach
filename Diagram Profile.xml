@@ -1,25 +1,25 @@
 <?xml  version='1.0' encoding='windows-1252' ?>
 <UMLProfile profiletype="uml2">
-	<Documentation id="0C205AE51F" name="ACH" version="1.0" notes="ACH"/>
+	<Documentation id="471D195FDA" name="ACH" version="1.0" alias="ACH" notes="ACH"/>
 	<Content>
 		<Stereotypes>
-			<Stereotype name="Diagrama de Actividades" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama General" notes="" cx="90" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
-					<Apply type="Diagram_Activity">
+					<Apply type="Diagram_Logical">
 						<Property name="pdata" value="HideParents=1;"/>
 						<Property name="toolbox" value="ACH_General"/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Diagrama de Datos" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama Lógico de Soluciones" notes="" cx="90" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="Diagram_Logical">
 						<Property name="pdata" value="HideParents=1;"/>
-						<Property name="toolbox" value="ACH_Capa_de_Datos"/>
+						<Property name="toolbox" value="ACH_Capa_de_Aplicaciones"/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Diagrama de Implementación" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama de Implementación" notes="" cx="90" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="Diagram_Logical">
 						<Property name="pdata" value="HideParents=1;"/>
@@ -27,7 +27,7 @@
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Diagrama de Negocio" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama de Negocio" notes="" cx="90" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="Diagram_Logical">
 						<Property name="pdata" value="HideParents=1;"/>
@@ -35,23 +35,15 @@
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Diagrama de Nube" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama de Datos" notes="" cx="90" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
-					<Apply type="Diagram_Component">
+					<Apply type="Diagram_Logical">
 						<Property name="pdata" value="HideParents=1;"/>
-						<Property name="toolbox" value="ACH_Nubes"/>
+						<Property name="toolbox" value="ACH_Capa_de_Datos"/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Diagrama de Secuencia" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
-				<AppliesTo>
-					<Apply type="Diagram_Sequence">
-						<Property name="pdata" value="HideParents=1;"/>
-						<Property name="toolbox" value="ACH_General"/>
-					</Apply>
-				</AppliesTo>
-			</Stereotype>
-			<Stereotype name="Diagrama de Seguridad" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama de Seguridad" notes="" cx="90" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="Diagram_Analysis">
 						<Property name="pdata" value="HideParents=1;"/>
@@ -59,19 +51,27 @@
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Diagrama General" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama de Nube" notes="" cx="90" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
-					<Apply type="Diagram_Logical">
+					<Apply type="Diagram_Component">
+						<Property name="pdata" value="HideParents=1;"/>
+						<Property name="toolbox" value="ACH_Nubes"/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Diagrama de Secuencia" notes="" cx="90" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Diagram_Sequence">
 						<Property name="pdata" value="HideParents=1;"/>
 						<Property name="toolbox" value="ACH_General"/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Diagrama Lógico de Soluciones" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Diagrama de Actividades" notes="" cx="90" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
-					<Apply type="Diagram_Logical">
+					<Apply type="Diagram_Activity">
 						<Property name="pdata" value="HideParents=1;"/>
-						<Property name="toolbox" value="ACH_Capa_de_Aplicaciones"/>
+						<Property name="toolbox" value="ACH_General"/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>

@@ -3,15 +3,20 @@
 	<Documentation id="2627AD26F5" name="ACH_Capa_de_Aplicaciones" version="1.0" alias="Vista Lógica de Solución" notes="Alias=Vista Lógica de Solución;"/>
 	<Content>
 		<Stereotypes>
-			<Stereotype name="Vista Lógica de Solución" notes="" cx="281" cy="127" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Vista Lógica de Solución" notes="" cx="325" cy="192" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="ToolboxPage"/>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="ACH::Agrupamiento Lógico(UML::Boundary)" type="" description="" unit="" values="" default="Agrupamiento Lógico"/>
 					<Tag name="ACH::Aplicación(UML::Component)" type="" description="" unit="" values="" default="Aplicación"/>
 					<Tag name="ACH::Base de datos lógica(UML::Class)" type="" description="" unit="" values="" default="Base de Datos Lógica"/>
+					<Tag name="ACH::Decisión de Arquitectura(UML::Feature)" type="" description="" unit="" values="" default="Decisión de Arquitectura"/>
 					<Tag name="ACH::Interfaz de Integración(UML::Interface)" type="" description="" unit="" values="" default="Interfaz de Integración"/>
+					<Tag name="ACH::Lineamiento de Arquitectura(UML::Requirement)" type="" description="" unit="" values="" default="Lineamiento de Arquitectura"/>
+					<Tag name="ACH::Principio de Arquitectura(UML::Feature)" type="" description="" unit="" values="" default="Principio de Arquitectura"/>
 					<Tag name="ACH::Repositorio lógico(UML::Class)" type="" description="" unit="" values="" default="Repositorio Lógico"/>
+					<Tag name="ACH::Requisito Arquitectónicamente Significativo(UML::Requirement)" type="" description="" unit="" values="" default="RAS"/>
 					<Tag name="ACH::Sistema(UML::Class)" type="" description="" unit="" values="" default="Sistema"/>
 					<Tag name="ACH::Solución(UML::Component)" type="" description="" unit="" values="" default="Solución"/>
 					<Tag name="UML::Component" type="" description="" unit="" values="" default="Componente"/>
