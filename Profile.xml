@@ -425,6 +425,31 @@ SwUGAAAAAAEAAQA+AAAAGAMAAAAA
 					<Tag name="Tipo Cliente" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
+			<Stereotype name="Componente" metatype="Componente" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAD6fl13yAlEndQEAAMAFAAAHABEAc3RyLmRhdFVUDQAHmycs
+a5snLGubJyxrvVTbSsNAED2vFfyHpU8VhLapl4pPohV9UAr6A6FJa6C2NYmK
+iF/tD3jOZNN6aR8iGobdndnZuZyZZTLcIcQCMRzuySWYYRtbeLW9gTbJ4RRz
+TLlS8hHfTnlqj2kT0yKnziEjP8EjZYcmBpRzeoxMd8mXiy8WIUaM9k6+6WMl
+GPNlCxfUZbjlPqFUzdOuxb5mFjGe+L6JHVLhv8TUwA21Oc5pNSWt0LUQYJ8k
+L10cURIXoIMevRx7+zd/qgLC7P4w84FV74z6jNqUpNyUXRtD34ErnpHFTGiv
+V79HGRBn3+Pt864elEPDFbFLI+oT69R/4VtxAfZqwre5i1WRdHHIv1d26sBz
+Pf7IepCs61RVDKp750c3dLcZQxXv63ot7rv3gi8mmjxpVqXE7Ig39OgkacI5
+1urEajhinJnllHq9fqXu5hZrwrux1VmSskzwYPNH9XR44RKn6SqbjLIyV3xN
+29A6kC0rGllOz59ykrac0q0lqgLTB1BLAQIXCxQAAAAIAD6fl13yAlEndQEA
+AMAFAAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAebJyxrUEsFBgAA
+AAABAAEAPgAAAKsBAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ID" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
 			<Stereotype name="Componente de Negocio" metatype="Componente de Negocio" notes="" cx="0" cy="0" bgcolor="12648447" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_ApplicationComponent" baseStereotypes="Archimate2::ArchiMate_ApplicationComponent">
 				<AppliesTo>
 					<Apply type="Component">
