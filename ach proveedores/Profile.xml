@@ -1,0 +1,793 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<UMLProfile profiletype="uml2">
+	<Documentation id="7D149D7EF9" name="ACH" version="1.0" notes="ACH"/>
+	<Content>
+		<Stereotypes>
+			<Stereotype name="Agrupamiento Lógico" metatype="Agrupamiento Lógico" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAe11qdlJiv7aywsC+x7+4w8C+w7u1d1dleVhmw7u1w8C+x7+4
+wsC9v7aydlNie15qdlNickxdwrSrxb+8zL6yw8C8x7muc09fc09fyLmvw8C8
+zL6yxL+8wrSrckxddlJiv7aywrSrwMDAwMDAwMDAwMDAwMDAu7m6u7m6wMDA
+wrq5w7azwcC/wMDAwrSrv7aywr++xL+8wMDAwMDAwMDAwMDAwMDAwMDAwMDA
+xbCry5eGy5eGyaCVwcC/xL+8wr++x7+4zL6ywMDAwMDAwMDAwMDAwMDAwMDA
+wMDAyp2Qy5eGy5eGy5eGw7ezzL6yx7+4w8C+w8C8wMDAwMDAwMDAwMDAwMDA
+wMDAwMDAyKGWy5eGy5eGy5eGwbq4xMC8w7++w7u1x7muwMDApKDckozokozo
+kozokozosK7Rwbq4yKGWypyPxbCrwMDAx7muw7u1d1dlc09furm6lI/nZFP/
+ZFP/ZFP/ZFP/qqjWwMDAwMDAwMDAwMDAu7m6c09feVhmd1dlc09furm6vLzE
+cmb6ZFP/ZFP/hn/vwMDAv8a0v8ayv8ayv8W2u7m6c09fd1dlw7u1x7muwMDA
+wMDAqKXZZFP/alv9t7bKv8a0ud1lud1lud1lud1mv8G9x7muw7u1w8C+w8C8
+wMDAwMDAwMDAjIXsop7dwMDAv8ayud1lud1lud1lud1lv8K8xL+8w8C+x7+4
+zL6ywMDAwMDAwMDAwMDAwMDAwMDAv8ayud1lud1lud1lud1lv8K8zL6yx7+4
+wsC+xb+8wMDAwMDAwMDAwMDAwMDAwMDAv8W2ud1mud1lud1ludxpwMK9xb+8
+wsC+v7aywrSrwMDAwMDAwMDAwMDAwMDAu7m6urm6v8G9v8K8v8K8wMK9wMDA
+wrSrv7aydlNickxdwrSrxL+8zL6yw8C8x7muc09fc09fyLmvw8C8zL6yxL+8
+wrSrckxddlJie11qdlNiv7aywsC+x7+4w8C+w7u1d1dld1dlw7u1w8C+x7+4
+wsC9v7aydlNie11q
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIANZtl12PJCfw1QIAABgLAAAHABEAc3RyLmRhdFVUDQAHw9Ar
+a8PQK2vD0CtrxZbbjhJBEIbr2sR3IFxhIiqsq6vGC6MYvVizib4Ay8lJgMHl
+INH41L6A/1c1zYCDm92wwXRo+lCH/6+qnu65fbWuzWxgNZtolNnU7ts9++l9
+rWh97Q9trt0fGjXsxJ6oPdRO20cP7NWO/GO1mr2X/MiWdiW7Ndnt2kIrK59h
+a6r/K9kbqw00yzWfaSVXn6l/qTm7NevJykA7M5cJyZ7sTOxSktgDIWu55HNJ
+7qIHwXdpd93fVDjmG96NDfpf3vML/J/dZlfyS1nFS/QD5/HNMS2KlbVGIIQl
+LPDEKKQSD5CDGRSJx9zHmdbhzj96w4Jx4oY2/UD7wSB3pCWPQHfpUtUMhm30
+GlZXq3LGC/HDJ/xyz0/mayCt2owodYQBlliPzC4dD/6wFvhh3HOsNSH45DsL
+zZvS70pnIUTbttnPCqbbeF7rV5d+R/1uzQ0ls5ZG3+2BoCe9kk3oskJkQ7fK
+5u2mglJNDd1z3y2kTJRRifxR5aCrezRAHPIfPavbWetKM7PfGtd3vGfyQ2Q+
+OPov6keeqdvY4zwSG/itJE+Wd6O6m7/UqPOFn1ZOYhmBhk73qRp2W/ZCs3Ti
+TyonPuoozYhSquu74tXxCL/T/tw4XXwnwJsrbxdFxs7133efZAipu4xBW1E4
+K6JxprXjx+DCWfeVYWqbb+kx2Zejtj39D+z/XQGH82zZc1V1yvKzYsQ9d3ye
++7J8OENylu7sMpOs3YzhYb73VRGj/b63VyJ63BbcqtwZ5Y2dZCbys3LvuXaD
+ZZXX2LijklRr84a5uWSMrpe+rWRVirroX8OW802EqxLbUnGfUW9UIjbTjZbe
+MlnxEuGmLd9Q8QIJDU5aWu/YG6O+971kkODlES8wOFLTfIv4LvE6osrJY6r6
+wV/VXHrlzDDinobhxNI7INdrYayTMrK4f5vySX3hvelo0WL9VPFvS3ttj9RP
+tR5nK0W8zFA1V1GBfwBQSwECFwsUAAAACADWbZddjyQn8NUCAAAYCwAABwAJ
+AAAAAAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAHw9Ara1BLBQYAAAAAAQABAD4A
+AAALAwAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Boundary"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+					<Tag name="ID" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio Agrupamiento Lógico" type="" description="" unit="" values="" default=""/>
+					<Tag name="CSP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Otro CSP" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Agrupamiento Plataforma" metatype="Agrupamiento Plataforma" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Boundary"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Agrupamiento Plataforma" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Entorno Agrupamiento Plataforma" type="" description="" unit="" values="" default=""/>
+					<Tag name="CSP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Otro CSP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Cuenta Nube" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Aplicación" metatype="Aplicación" notes="" cx="0" cy="0" bgcolor="16776883" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAl5eXgIB/gIB/gIB/gIB/gIB/gYGBr6+vwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAfHx7g4KAiIaFioiGioiGgoB/h4aFmZmZ
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDApKSkq6Wi19DK19DKeXZ1wMDA
+wMDAwMDAwMDAwMDAwMDAwMDAvb29pKSjoaCfoaCfmZiYa2VjoZmUoZmUZmVj
+oaCfoaCfoaCfra2twMDAwMDAwMDAe3h0trOwvLq2vLq2vLq2vLq2gH58rKqn
+vLq2vLq2vLq2vLq2ko6KpKSkwMDAwMDAZ2Nef3pzf3pzf3pzf3pzf3pzZmFc
+e3Vuf3pzf3pzf3pzf3pzd3JrkY+OwMDAwMDAhX11m4l1gXhtgXhtgXhtgXht
+gXhtgXhtvaOF/9Sk/9Sk/9Sk7saZlJOSwMDAwMDAhX11enRv4N3Z6+jkq6mm
+5+Tg5uPg5eLefXFj/9Sk/9Sk/9Sk7saZlJOSwMDAwMDAhX11VlJOSUhHrKqn
+fn16joyKaWhma2poeGxg/9Sk/9Sk/9Sk7saZlJOSwMDAwMDAhX11enRvyMXC
+6OXhmZeUzMnG1dLP2tjUfXFj/9SktJt8i31oOmBrgYGBpqanwMDAhX11VFBN
+eHZzeHZzeHZzeHZzeHZzeHZzdmxg3rmPPXSIP42rRoWdQY+uUGx6vb29hX11
+bWVekYuIkYuIkYuIkYuIkYuIjIiEjn1qk4l0QoegbXuB5+bkW293VISdnJ6f
+gHx5zKmEu5t4u5t4u5t4u5t4u5t4vp563biOQ1RVQpq+t7i4+Pb0jpibSqrT
+b3Z6vb29paWlo6Ojo6Ojo6Ojo6Ojo6Ojo6Ojo6Ojnp6eTn+YTXaGcoSLTH2S
+WHWGvr6+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAubm5YW10X3SBT73p
+YnR9Z291vr6+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAs7S0
+dXt+urq6wMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAACAmF3lmb31+QMAAE4RAAAHAAAAc3RyLmRhdMWX227jVBSG
+P8TVIPEOVuYmGdEmTuIeBs1F1WagElMqWq6Ra7upZxzb2G7JCA3vygNwxQug
+vfaOD6nrJlCmquTu2Ou8lv/1O+cGl5QAiwUuITFf8xW/y/UFN/yCS0TInBiL
+N1j0iAi4pqDHt0burlWuICGtSQX4hBS4XBkbIQERfqkR47IgKHW03pAhFsck
+RCRkWPiiZ+FxS0BGSoJFTsCcW4mgx4xcfPny7JQFqXhV9mN54hHyNzE94yfk
+Gos+3+OSc4nLnP6Wlr4R32cS1x0JPQYMjP1VVV9wQUDBW0IiolpmfcY4OGLF
+5pCxnMaMmDAo6/iprGckOVtPGPlMqndCQI5LRiaxqeiGnJvqvyORTqr+eSL1
+77McY3Ng8j3A+UxZnktePrd4FITSqf8rv+o0ZvrsXdw2E5t9JmWn9sxpwugZ
+O7V9N6aM7nVj2pnDf+210zLL+pwRSC4uMXPJvm+iG5n3YNQ4VVZSMkHogohY
+6vmyRMyXUhUtWXnTyHmKR0IsNfelP+r3QlAzNpUPpF+FWHONrJr/9yQSy8Kg
+ty8dXdk5IpUO6vdE9UdZPL5nfcxrLP6QaVrKJFmkLBmI7dxU0zJxFlJZFcOu
+ZOFLxdS9yoclPnVWR7UYPPO8vsUSqdtqwioLbwxWz2o7SuW8lFxVnqnpVeVZ
+a6k7CuFXWkNemZOe74yCVHRu6Nc6uCDhTiYpoc+OwXebcU0mkh6vy0welNjb
+WOKQ/Uf9bCKz15BRdfVbs82lTgkfCB58vm2tJtiPxjfl4Bniszfops10Y5nu
+TO2N6tEe0+euSLMf7dluIrPXOZt263Q+JPVUM/KKoTk1uaqq0lyuFhGu4NVC
+9mAg2OPLbtYoqp+rSK9kO2T8JXd8s0sX/Gn0ghr2zjgSn5b5W2H9O875kZ+4
+5IgzLpkJ9s6EL8eCzNqLtnNV7gNVJ08QPiw5ttoBCj0XEk/AUhBWzcBui++L
+0qonOWVG675nzyBwVG6TRP5X3vIay1c+A7MX1Jb6mdigv47xjLccY/HRnE8Y
+8LolPlWxavd1xdedu/ZUbS1fOnfLe9NHdf1V9oPWC817Y5nea49Xsme92lau
+T4jqdLPG1VO1+d21nac40065E3dwZNLVjt0lFabRq3GMbqZRr1q314Qvvnw6
+v+u85Ttcrht8oye1VvFkhqlYhhEFhjH0HuExoXwhumaudOfdkllqlqL47ZL9
+J+Ao8zKDihPl8g0cbMFQLhoMpcmtNT9OJf+Cj9KlU3JOJJLfWvz+IBX7ULLC
+FdNecZp2dt2N/Jo3q8lIhT0rpD0w+8kp95RGZ6dTz1nTOzTfHOt6zV2zsu40
++PI6+q9sr0s9jP6P4/+n2uT+A1BLAQIUAxQAAAAIAACAmF3lmb31+QMAAE4R
+AAAHAAAAAAAAAAAAAACAAQAAAABzdHIuZGF0UEsFBgAAAAABAAEANQAAAB4E
+AAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+						<Property name="_makeComposite" value="True"/>
+						<Property name="_defaultDiagramType" value="ACH::Diagrama Lógico de Soluciones"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Tipo Aplicación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proveedor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Appliance" metatype="Appliance" instanceType="Sistema" notes="" cx="0" cy="0" bgcolor="11075496" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Device" baseStereotypes="Archimate2::ArchiMate_Device">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Asociación" metatype="Asociación" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Association">
+						<Property name="compositionKind" value="none"/>
+						<Property name="direction" value="Source -&gt; Destination"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="_lineStyle" type="" description="" unit="" values="" default="OrthogonalR"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Balanceador" metatype="Balanceador" notes="" cx="0" cy="0" bgcolor="9830293" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Device" baseStereotypes="Archimate2::ArchiMate_Device">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Base de datos física" metatype="Base de datos física" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAAAAAAAAAAAA
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAWFhXWFhXOTk6OTk6OTk6OTk6OTk6dnZ2
+WFhXwMDAwMDAwMDAwMDAwMDAwMDAWFhZ0qic68vE9u/x/fr7//z99/Hy58zE
+1Kua2rCiQkJDwMDAwMDAwMDAwMDAwMDAWFhZy6KG6sef6uTl+ff4/fz89/b2
+4czDw5iC0KmOQkJDwMDAwMDAwMDAwMDAwMDAWFhZ066M5Mq6+dzJ+dzJ+dzJ
++dzJ5MvK2LKb2bObQkJDwMDAwMDAwMDAwMDAwMDAwMDAeXl57M2d5tjY7ujp
+8u3v7ebo68+xzqiEeXl5wMDAwMDAwMDAwMDAwMDAwMDAWFhZxZ2B6sef6uXn
++ff3/fv7+Pb34svIyaJ+0aiIQkJDwMDAwMDAwMDAwMDAwMDAWFhZwJh+7Mmi
+6+fo+vn5/P38+ff44MrKzKOAy6WLQkJDwMDAwMDAwMDAwMDAwMDAwMDAeXl5
+7c+s+dzJ+dzJ+dzJ+dzJ5czA1q2TeXl5wMDAwMDAwMDAwMDAwMDAwMDAWFhZ
+xJyA7Mii7Obn+Pb3+vn49fLz48vAyaJ+y6OPQkJDwMDAwMDAwMDAwMDAwMDA
+WFhZwJiB6s6s7+vs+vn5/fv79/T148vAxp2A0KmOQkJDwMDAwMDAwMDAwMDA
+wMDAWFhZx6GA6M6x7OXm9PDx9vHy8Orr6Mi2zKaCz6eUQkJDwMDAwMDAwMDA
+wMDAwMDAh4eI3LOg+dzJ+dzJ+dzJ+dzJ+dzJ+dzJ5s3B782wh4eIwMDAwMDA
+wMDAwMDAwMDAv769h4eItqajl5eYgICBgICBgICBl5eYuKilh4eIvry8wMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAOit2VzWcYAJXwIAAFoHAAAHABEAc3RyLmRhdFVUDQAH2KE9
+atihPWrYoT1qlVVdb9NAEJxnJP7Dqby4EgKSqLTAUwU8FiHBH0jipk1xnGCH
+SoD6q/sHmNn12T47tKpO5/uau9udnT3XuMYcO1wiYMPeGiWe4xn+2jc05TVL
+wCeubogsUbO3ZXvJXsBv1iXHBWvVzGW44GkVyz1xjvnIXXMb5XZfwVGwHStW
+tSXPEeY4uV3old35h70MZ3iDl5x/x/YYHxJsTcTe/NFZ0aYME2IntustTq2d
+sWh3OLB/xbsKlvSEM0xt5xQnLOr53NCGMXMTvIL8/2V+7nhi4LcytuXxjj4X
+cE/Vaq6w1Zyo7cDCvTErL+f8XtO2oQUb7rk1T7ZcdbbEwBDnd6S4Q6y6F+e8
+VYwE2+Uxkw4qvIdsX2NBD28sqh5hRewn59aGzW3F7/FbQotV9JemRSFkax8l
+T2vTTt5wp1tDw9bKtKiVvs3iaJl4FnUTT+/3Ot/T+UNspKylpz2MTXGRV+WF
+GKjMe88KKfCKzPmcsyk/K8tSz9WS664b9ffwzIsaUgbkrUb6NqUrY/VE9Tvf
+0ps0+IP7/r9nrJapaf479LrI4prWKi+jZhRnWSr1K+uEuLexdJK+AMJ1yMjj
+MFbTA/yP7ZqZXef0zb3ctqzpK/98JqN6xP8tpD3XvDiO9jvbnVc7y27Pznpg
+f8yf7k7Z/dSsHitavqcczBJuxMjjHD2mh6crQP07+6rWvX+MVLWweGrl0F/m
+q/G/tjdQeS3tuKJLjjfcLe71RspuWTZvXgXFcMHRTTvyPChY/b8l7lLPPDMV
+0yuLcIYjfGPtOBzzFV/uvaFf4Asje4HP7B212Dv8A1BLAQIXCxQAAAAIAOit
+2VzWcYAJXwIAAFoHAAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAfY
+oT1qUEsFBgAAAAABAAEAPgAAAJUCAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Base de Datos Lógica" metatype="Base de datos lógica" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAxLm0zamU05x415Nf2I9S2I9S15Nf05x4zamU
+xLm0wMDAwMDAwMDAwMDAwMDAy62d2I9S1YhG04I7141P2I9S2I9S2I9S1ZJi
+1ZJi2I9Sy62dwMDAwMDAwMDAwMDA141Q04E41olI2I9S2I9S2I9S2I9S2I9S
+1ZJi1ZJixoyM2I9TwMDAwMDAwMDAwMDA2I9S1otM04E50Honz3UTznMFznMF
+z3UT0Hon04E51otL2I9SwMDAwMDAwMDAwMDA1IQ+0Hgg04I71olI141P2I9S
+2I9S141P1olI04I70Hgg1IQ+wMDAwMDAwMDAwMDA0oA32I9S1YhG04I7141P
+2I9S2I9S2I9S1I5h1I5h2I9S0oA3wMDAwMDAwMDAwMDA141Q04E41olI2I9S
+2I9S2I9S2I9S2I9S1I5h1I5hx5+M2I9TwMDAwMDAwMDAwMDA2I9S1otM04E5
+0Honz3UTznMFznMFz3UT0Hon04E51otL2I9SwMDAwMDAwMDAwMDA1IQ+0Hgg
+04I71olI141P2I9S2I9S141P1olI04I70Hgg1IQ+wMDAwMDAwMDAwMDA0oA3
+2I9S1YhG04I7141P2I9S2I9S2I9S1ZJi1ZJi2I9S0oA3wMDAwMDAwMDAwMDA
+141Q04E41olI2I9S2I9S2I9S2I9S2I9S1ZJi1ZJixoyM2I9TwMDAwMDAwMDA
+wMDA2I9S25hj4KmA5LSQ5rmW57qY5reT5LCH4ah53qBu2pRc2I9SwMDAwMDA
+wMDAwMDA4ayG7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy6sar5rmV466C3Z5rwMDA
+wMDAwMDAwMDA7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy57qZ466C
+wMDAwMDAwMDAwMDA1MS67Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy57yb
+0LmowMDAwMDAwMDAwMDAwMDAyMK+2MW548i16cmz7Mqy7Mqy6cmz48i12MS2
+xr24wMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAHK9ll2nnucQLAMAAIQMAAAHABEAc3RyLmRhdFVUDQAHHQsr
+ax0LK2sdCytrxVbBbtNAEJ0zEv9ghUsqIUocKAFOURsEh1aVyg8kcZK6JE6w
+00iA+tX8AO/NeG2v4zZEKUWW7dnd2d15b2ZnNpNrGcpKJhLIAlIsiTyXZ/JL
+v0H+HOMJ5AyjC2gmkkFa4j+BFMgPvGO053jTvK8t51gtxfMbeqZzillDbUW6
+3xytQGdM8fKfYB3qHHm7U3uqe/6E1JaevJaX6H+P/5F89HQzaKwVD9dyNrWl
+A92OzjqRd/rv4uHsoAHpaTHTVpzJrdrdkgHaa1gYYTSQL+BjBc1JzgtHiICY
+W966MRCQlc/QyOQrvjO09luPVrfkArZMZAP9Fuz3mfK95p4r5eQT1pnjKbG1
+JZS3eLhuB2yGKoVgypiprnXntSZYgbw8Jq6BMnwmjB+LHNpJS4/lMvfFOf6R
+7hljPrUek4MQLPRyNnroe3oOLhV1BA+PMR6rl58OfSmF8uY/oL8/Ag7H2cGp
+7xZePsmlbkMG+fc4m7x8OEL6zPJi1ZPs+zuEh+3dFEWUHt67Klvm7cgrYf5l
+jkvBJDldQWJdIo8r8DkXqwn8s2+uo5GyWl3R/JIK68EQ32tYWrdngTkbxbXE
+qPHHWlHXsz18vab6Yyj62JXVh1GT5NWNFTOVD0LbYxkB4Y2w/lktZG37jr5Y
+dSMdsX1sl6DQZZ0ca9WmBm2tahEpTw/5MO4sdxhbU2HV5kjVZnLESCyRuQrr
+Vq9KJXa/v4kNnzV/tYd1fb2yLhs/qaK3+wOzIeuz9RmbxJnqfcZuNQnGLW4o
+r8XuKC6GeE6jIkb8s1Ed2Y4e7s2zYHwz3hiD3zDv/jnb0RJqzDOjcBbj9lZ4
+g3ExQz/TUka/5aIM+YRtxomfNahXajoe675ijd9tV1ft6gOboVwWrPFLfNbT
+RvSQ/40w9izmybGz39guUa30dNvpzGr2u/NT7km79z3V2xFN7D4HzP0lN2Rk
+N0e74mH/CKBsOZFvVrmNM6pG6k+O+BnZWOK9gLdi5kCea8aORXSC9gKzyT1z
+pFUinhDLCvThCK2bomXnoFq36rnUTiZ9OlMPs/Zd5TXNMVlH6jL3WrVf4O7a
+xy1mAIn1znTv5A9QSwECFwsUAAAACAByvZZdp57nECwDAACEDAAABwAJAAAA
+AAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAHHQsra1BLBQYAAAAAAQABAD4AAABi
+AwAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
+						<Property name="_makeComposite" value="True"/>
+						<Property name="_defaultDiagramType" value="ACH::Diagrama de Datos"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Motor base de datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Canal" metatype="Canal" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAJSrNV1x5mwj8AEAAEAHAAAHABEAc3RyLmRhdFVUDQAHmqGx
+apqhsWqaobFqvVXLTsJAFD3bmvgPkxoTSIxi3GlcIBglkQ12b2opWtNWpJQY
+DR/rB7DyBzz3Tivgs7AgzQwzc1/nnJlcMtzDxxAhDBKuIqTYxhZedTbFl+AR
+E/qM+VtDA3s8a6COkyWvWKNLr0N6fPVc9D7gZ3DFKF8rG46Yc4Yct5znuALm
+SzFg9jvaRjzv88TQ6uvOcBfQYveGMZLH1t/lqq9ZpI7MM8Xof8MiWfvfqtfg
+kk+IZ2XV4irlasS1q9zmLO2qZDr95LvIpEsOUiXmzmOOIfn7rCeI56o7jLhR
+NYRxyrhTDpccbfWQ9d2ijsN7qepr/SMqacjrklEZUfiME5YeLUPVtcWzVHNa
+ji6atAjnCX0yDrkPubWoqCJq1PnZCiULR6PkTYy1QhP72GGdJi5wjA7a3Elc
+ycRq5qgameq1DtaexvtUYF2cvY3gbKuW8pYivoBc8b7TpwrC9kYQdrjv0z5i
+hqCyep2NYOvq3UqvifBS3HZV9bobQehpb0rpP6DHSHvcKii9FVH+ne3/TPOO
+ZTvzEesbXGtflUyJKmG7qNX9iTZZyYn0WOm65/qmpeuEZC1eoo9k/a0Pnqmf
+vK7kx264/H/RpvUBZZ+3tQxjYsZbPIZdSpSe6b3IDeQFajsLE2Ek0fY2xCsv
+ELwp5qAipyk+AFBLAQIXCxQAAAAIAJSrNV1x5mwj8AEAAEAHAAAHAAkAAAAA
+AAAAAAAAgAAAAABzdHIuZGF0VVQFAAeaobFqUEsFBgAAAAABAAEAPgAAACYC
+AAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Association">
+						<Property name="compositionKind" value="none"/>
+						<Property name="direction" value="Unspecified"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="_lineStyle" type="" description="" unit="" values="" default="OrthogonalR"/>
+					<Tag name="ID" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Canal" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Componente" metatype="Componente" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAD6fl13yAlEndQEAAMAFAAAHABEAc3RyLmRhdFVUDQAHmycs
+a5snLGubJyxrvVTbSsNAED2vFfyHpU8VhLapl4pPohV9UAr6A6FJa6C2NYmK
+iF/tD3jOZNN6aR8iGobdndnZuZyZZTLcIcQCMRzuySWYYRtbeLW9gTbJ4RRz
+TLlS8hHfTnlqj2kT0yKnziEjP8EjZYcmBpRzeoxMd8mXiy8WIUaM9k6+6WMl
+GPNlCxfUZbjlPqFUzdOuxb5mFjGe+L6JHVLhv8TUwA21Oc5pNSWt0LUQYJ8k
+L10cURIXoIMevRx7+zd/qgLC7P4w84FV74z6jNqUpNyUXRtD34ErnpHFTGiv
+V79HGRBn3+Pt864elEPDFbFLI+oT69R/4VtxAfZqwre5i1WRdHHIv1d26sBz
+Pf7IepCs61RVDKp750c3dLcZQxXv63ot7rv3gi8mmjxpVqXE7Ig39OgkacI5
+1urEajhinJnllHq9fqXu5hZrwrux1VmSskzwYPNH9XR44RKn6SqbjLIyV3xN
+29A6kC0rGllOz59ykrac0q0lqgLTB1BLAQIXCxQAAAAIAD6fl13yAlEndQEA
+AMAFAAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAebJyxrUEsFBgAA
+AAABAAEAPgAAAKsBAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ID" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Concepto de Arquitectura" metatype="Concepto de Arquitectura" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAPTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7
+PTI7PTI7PTI7PTI7PTI7wMDAwMDAwMDAPTI79VLV9VLV9VLV9VLV9VLV9VLV
+9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV9VLV9VLV9VLV9VLV
+9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV9VLV9VLV9VLV
+9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV9VLV9VLV
+9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV9VLV
+9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV
+9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI7
+9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDA
+PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7wMDAwMDA
+wMDAPTI79VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAPTI79VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAPTI7PTI7PTI7PTI7PTI7PTI7PTI7wMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<AppliesTo>
+					<Apply type="Package">
+						<Property name="_tagGroupings" value="Arquitecto de la Solución=Asignación de Recursos;Ingeniero de Aplicaciones=Asignación de Recursos;Líder de Equipo=Asignación de Recursos;Líder de Seguridad=Asignación de Recursos;Líder Técnico=Asignación de Recursos;Product Owner=Asignación de Recursos;Arquitecto de Software=Asignación de Recursos;Arquitecto de Integración=Asignación de Recursos;Arquitecto de Seguridad=Asignación de Recursos;Arquitecto de Infraestructura=Asignación de Recursos;Arquitecto de Datos=Asignación de Recursos;DBA=Asignación de Recursos;Arquitecto de Comunicaciones=Asignación de Recursos;Especialista Monitoreo=Asignación de Recursos;Diseño Devops=Estados Documentación Dominios;Diseño Comunicaciones=Estados Documentación Dominios;Diseño Base de Datos=Estados Documentación Dominios;Diseño Información=Estados Documentación Dominios;Diseño Infraestructura=Estados Documentación Dominios;Diseño de Seguridad Informática=Estados Documentación Dominios;Diseño Arquitectura Aplicación=Estados Documentación Dominios;Diseño Integración=Estados Documentación Dominios;Diseño de Seguridad=Estados Documentación Dominios;Fecha de creación=Fechas;Fecha de presentación=Fechas;Fecha de aprobación=Fechas;"/>
+						<Property name="_tagGroups" value="Asignación de Recursos,Estados Documentación Dominios,Fechas"/>
+						<Property name="URI" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Aplicación Relacionada" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto de Comunicaciones" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto de Datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto de Infraestructura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto de Integración" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto de la Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto de Seguridad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto de Software" type="" description="" unit="" values="" default=""/>
+					<Tag name="DBA" type="" description="" unit="" values="" default=""/>
+					<Tag name="Diseño Arquitectura Aplicación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Diseño Base de Datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Diseño Comunicaciones" type="" description="" unit="" values="" default=""/>
+					<Tag name="Diseño de Seguridad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Diseño de Seguridad Informática" type="" description="" unit="" values="" default=""/>
+					<Tag name="Diseño Devops" type="" description="" unit="" values="" default=""/>
+					<Tag name="Diseño Información" type="" description="" unit="" values="" default=""/>
+					<Tag name="Diseño Infraestructura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Diseño Integración" type="" description="" unit="" values="" default=""/>
+					<Tag name="Especialista Monitoreo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Concepto de Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha de aprobación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha de creación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha de presentación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ingeniero de Aplicaciones" type="" description="" unit="" values="" default=""/>
+					<Tag name="Innovación o Mantenimiento" type="" description="" unit="" values="" default=""/>
+					<Tag name="Líder de Equipo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Líder de Seguridad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Líder Técnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Product Owner" type="" description="" unit="" values="" default=""/>
+					<Tag name="Servicio Relacionado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de requerimiento" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Decisión de Arquitectura" metatype="Decisión de Arquitectura" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Feature">
+						<Property name="isStatic" value="false"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="RAS" type="" description="" unit="" values="" default=""/>
+					<Tag name="ID Decisión de Arquitectura" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Dispositivo" metatype="Dispositivo" notes="" cx="0" cy="0" bgcolor="7798646" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Device" baseStereotypes="Archimate2::ArchiMate_Device">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Elemento de Nube" metatype="Elemento de Nube" notes="" cx="0" cy="0" bgcolor="15453831" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_SystemSoftware" baseStereotypes="Archimate2::ArchiMate_SystemSoftware">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+					<Tag name="CSP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Otro CSP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Elemento Nube" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Despliegue Nube" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Cuenta Nube" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Entorno Ejecución" metatype="Entorno Ejecución" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ExecutionEnvironment">
+						<Property name="isExecutionEnvironment" value="false"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Entorno Ejecución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+					<Tag name="Otro CSP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="CSP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Cuenta Nube" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Instancia de Aplicación" metatype="Instancia de Aplicación" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_ApplicationComponent" baseStereotypes="Archimate2::ArchiMate_ApplicationComponent">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+						<Property name="_makeComposite" value="True"/>
+						<Property name="_defaultDiagramType" value="ACH::Diagrama de Implementación"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Ejecutable" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Instancia de Repositorio Lógico" metatype="Instancia de Repositorio Lógico" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAFhTl12LdTTqagIAACgKAAAHAAAAc3RyLmRhdM2W3W7aQBCF
+v+tKfQcLbowUBWwgIfSqSqlaqURRkxcwYIhbsKltctGqT90XiPZgg5efKlVR
+U1kC/8zMnjlndmYzHghYEuKwICAi5jWv+KFfp7iaNHEYEpHJymFKxIwVqZ7G
+RMzlOyElYqy3E0LmOHwmZElCRkROIosEh08kzGSdWKsZv6msvxPi0qPFGQ5X
+tGjwxrLNCMmFP1acueK7eLTw5HXBpf7btDfe+7ldb3zXMU1uMQ41BmTkBEyE
++SMLlswJWWhN88Vk/4uYmhU3YoqDywcCMu4JmOH+YbwzIbhhRcgjCTUaNKxV
+bJ3K606svJcq80puLj5duorrcYWvO59WhZsyxk/rySiZqUpOl9dADL8jJCMg
+JRVOg7TJbaHFkISJ1lxXVXpSDnw8egUbPbovwMGtsp6wYkxOJJX/XfbbO5/O
+f1UBf5+nxyXtjcoXxV37QA95GZVPoWSn6IxVJTvPzvD0VdQ9uof2O67Hufqu
+6W2p5oPDUrMhFn9LAk2PcorYMybZmQK56ieXV84D7h6OBQmPyifBLXjzDnC1
+XsO2OzR5zHpjy6pXibp7t41jvz8U2UZgR3sO2kN2oXg7zs600DiQneHTcPxV
+k3vXZ19LX1re6yQRSI+VZvJ60qd71TeXvpmme5Wfba5+JYdtBWWV04rBOlK0
+Y+eVgfbaN1VYvjmROGJsXTHrSgvoa5f2uVbUrNJxJ8JfUx9IZBWTsGBESvhb
+j4byGBc9IdWXEsOIgC+KV1Z3aHWQ3eoON+emmdCbLnRXdJeSv11Fy72Uy7rO
+DW8ZMqBOnzrjAneJ3Gh1TkwgDHXhr7L/BFBLAQIUAxQAAAAIAFhTl12LdTTq
+agIAACgKAAAHAAAAAAAAAAAAAACAAQAAAABzdHIuZGF0UEsFBgAAAAABAAEA
+NQAAAI8CAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Object"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Integración" metatype="Integración" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Assembly">
+						<Property name="direction" value="Source -&gt; Destination"/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Interfaz de Integración" metatype="Interfaz de Integración" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIADpTm10FsyPlvAMAAFYRAAAHABEAc3RyLmRhdFVUDQAHiecw
+a4nnMGuJ5zBr7VdbTxNBFD6vmPgfNu1LJRqgtVwkPhBBbKKEBBIfjDGlW0pD
+b9KlRoy/2j/g950z09nd7oY2gk9k09nZmXP/zpwzncqVtGUiXYlkiFlfRvJc
+nskvHdew+w2rA6z3sBPJW/wq0gH9SBKMN/jad7SzFWi7EoMuAf0FOLpyia8u
+ZvGcb4S9IdY8j/Ft4InknYxBO4bECBzki6DnVnVMsB7JFPMeVmhHRY7wTV2x
+7rUgd6JaKZ+2tcHdlz+YV5yePiyKpCYfsDeVc4w9fK0m6aXqPlG7ZqCvyAs8
+EWIbyRnWEnkP2gGe4E9N6tLEQ94t2cMXZ3XZlAZ49zH/PY/gQL2MHtDWI43X
+Ifan2L3BQ7to2Yacunh/wpvYEbGOUq3qVx2e7ToPd7H2+H6dqicxkOhgv69o
+PKxHYVaX1//Bo3KklrN9S3aQUR6NbTdrIM8e3/YiNJazmrHdXIg418qsvk9e
+EYKcZeXdQAJtbcOLnnpXc3bYuIV3ekZu45yAlzU1AddI41UVX9mq6rWn3JB1
+N2MsY9h/i9o4nddn8lLaGCNrZax0xN/iWm5DqJnEhtnCqHt8iFoHI/NpoNhG
+JXqs1hoV88FX9Ut83zldwd4yKUbn+8tqHaasx1xAT6K+DDPUZTl7jh3rE+ZR
+K+dLfr2HnXQeM1e9juBJEdqW6/kYLGpMZ0KxpC/3Wv0Ga1VQHcgx5vdR59ez
+Plbla84mfxb8ex1ZxZl982d51nLZRM3E0U7bEBjRnzbWiEg+e3j281nIDGVd
+Ztx89g2EmRc0UKKvId6jA0jtIK/6qOzctbWJsC5ZhSeH6cpGhVlHTyiHOhiR
+QLvoC2k9/qQmylbzApdl6AnqZMhMq0inSp2tyk1UMzvDDdf7bRaQSPN+1ugk
+8JW8+RPPs06P7YxfOQvv1C7aOHDU7H8zyDvHu+b0+xpoFB/VX0/RxL1kkcZ0
+8iSaTtYIj6i/oS3e2jiGXjF2ssrO7eq95un2lffr6fb17x6VI7Wc7U+3r3IE
+F29fR8rJbkapof40XB7vuQjupGpgvisdIxKs8OEWw5xjFFnj+c83faOx3sIu
+xf+QrJSRfNdKwopF7NlPfDdhhFnn7E5Q3Dt6c/2MAFEaY846aR1nuS5yluki
+2ZzwNw3an8hPzY4W1g/Vkh8Feq2qX887ts+QBBz0NX3PCbccyzfqYH+x3pO+
+JxD9NFqvHEoNh3ADKPG97XAu42vm+DzKeb6hWPdi96jNpTczN+A1lcwOZlRe
+dp6KcY9L/KLfjPA1qIooLONs/AtQSwECFwsUAAAACAA6U5tdBbMj5bwDAABW
+EQAABwAJAAAAAAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAHiecwa1BLBQYAAAAA
+AQABAD4AAADyAwAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Interface">
+						<Property name="_tagGroupings" value="Patrón Composición=API-Webservice;Patrón Exposición=API-Webservice;Patrón Pass Through=API-Webservice;Patrón Wrapper=API-Webservice;"/>
+						<Property name="_tagGroups" value="API-Webservice"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
+						<Property name="_makeComposite" value="True"/>
+						<Property name="_defaultDiagramType" value="ACH::Diagrama Lógico de Soluciones"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Tipo de Interfaz de Integración" type="" description="" unit="" values="" default=""/>
+					<Tag name="ID" type="" description="" unit="" values="" default=""/>
+					<Tag name="Endpoint" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Interfaz de Integración Física" metatype="Interfaz de Integración Física" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_ApplicationInterface" baseStereotypes="Archimate2::ArchiMate_ApplicationInterface">
+				<AppliesTo>
+					<Apply type="Interface">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+						<Property name="_makeComposite" value="True"/>
+						<Property name="_defaultDiagramType" value="ACH::Diagrama de Implementación"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Herramienta Integración" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+					<Tag name="Otra Herramienta Integración" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Lineamiento de Arquitectura" metatype="Lineamiento de Arquitectura" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Requirement"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Categoría Lineamiento" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio Lineamiento" type="" description="" unit="" values="" default=""/>
+					<Tag name="ID Lineamiento" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Middleware" metatype="Middleware" notes="" cx="0" cy="0" bgcolor="8781701" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_SystemSoftware" baseStereotypes="Archimate2::ArchiMate_SystemSoftware">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Motor base de datos" metatype="Motor base de datos" notes="" cx="0" cy="0" bgcolor="7995257" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_SystemSoftware" baseStereotypes="Archimate2::ArchiMate_SystemSoftware">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Principio de Arquitectura" metatype="Principio de Arquitectura" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Feature">
+						<Property name="isStatic" value="false"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Categoría Principio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio Principio" type="" description="" unit="" values="" default=""/>
+					<Tag name="ID Principio" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Repositorio Lógico" metatype="Repositorio lógico" instanceType="Instancia de Repositorio Lógico" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAvr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+
+vr6+vr6+vr6+vr6+wMDApKSkWFhYV1dXV1dXV1dXV1dXV1dXV1dXV1dXV1dX
+V1dXV1dXV1dXV1dXWFhYnZ2dmJiYEhISEhISEhISEhISFRUVGBgYGBgYGBgY
+GBgYFhYWEhISEhISEhISEhISkJCQmJiYEhISEhISEhISEhISLi4uKSkpKSkp
+KSkpKSkpLi4uEhISEhISEhISEhISkJCQmJiYEhISEhISEhISEhISLCwsEhIS
+EhISEhISEhISLCwsEhISEhISEhISEhISkJCQmJiYEhISEhISEhISEhISLCws
+EhISEhISEhISEhISLCwsEhISEhISEhISEhISkJCQmJiYEhISEhISEhISEhIS
+LCwsEhISEhISEhISEhISLCwsEhISEhISEhISEhISkJCQmJiYEhISEhISEhIS
+EhISLCwsEhISExMTMzMzNTU1KysrEhISEhISEhISEhISkJCQmJiYEhISEhIS
+EhISEhISLCwsEhISFRUVQkJCMjIyExMTEhISEhISEhISEhISkJCQmJiYEhIS
+EhISEhISEhISLCwsLS0tLy8vLCwsEhISEhISEhISEhISEhISEhISkJCQmpqa
+HR0dHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHR0dkZGR
+nZ2dSEhHR0dGR0dGR0dGUFBQeHh4enp5enp5enp5enp5enp5enp5enp5fHx8
+r6+vrq6ua2tqaGhoaGhoaWlonZ2dwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAvr6+vr6+vr6+vr6+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAGy9ll0I1a2C5gIAACILAAAHABEAc3RyLmRhdFVUDQAHKgsr
+ayoLK2sqCytrxVbBbtNAEH1nJP7BCpdUQpQ4UAKcqjYIDkWVyg8kcdK6JG5w
+0kqA+tX8AO/N2LHXdSpQStHK3tnd2dmZN7Mzu8IFRlhiiggLUikyPMUT/LR/
+VLR9tgjHXF2QM8OK1BX7KakI3/lNOJ7zy4u5Lk4oLWf7RT7nOeKukY0SO2/O
+UWQ7ZvzUZ5Qjnr3gdHHP7MwfpLoY4CWec/4t+z28D3hX5FibPZJV6tRFj7w9
+23WAN9b32bQ7arH0aLPTJZ7j2vTuYMjxmhomXI3wiXgsyTktcNGKLJDNnUBu
+SguEykdyrPCF/3OO/k6etO7gM3WZ4ob8HeofIhV6rWxnhskHypmzVbZ1EeM1
+m+T2iGZsVEykHJm6rNtgNKUE4fKQdg0N4WMofjxypKc03cdp4YsT9omdmXK/
+uB4Sg5goDAo0Bpx7fAxOzeqEHp5wPTUvP571FRXj1X+wfnsE7G5nj7e+v/Hy
+QUH1WzLIv7ezzcu7WyifeV6se1Jzf2bhbme3RZGo+8+u0555e3gB5V/luJxI
+CtMlKdUl4bgknnN4TVCvubmtJoZqXaL7JYfqwYj/C2ra1GfBPTdm1xVXHT/V
+iiafnxHytdUft+KQp6r6KGqyorqpYuZ4B+meYkwLL6H657VQte0b51LjTWzF
+z/FTog2v6uTEqrY4pGudS5bq9ggPx85zh6M1g6q2Vuo6CyNFYmVZWWFL6XWq
+sj2cb0MjRC2Udj9vyFfVZccnN+v9/aBsqPrsc46m7MztPeOvmozrHjei1/A3
+ShlDuqfJJkbCu1FfuRs9Olt3wfFWvCkGv3Lf9j13oyW2mFdG0S7F7TX0gilj
+Rn6Wpop+z0Ur5hONFSdh1hBfxVni2PSVavw2vZpzfmP1rWpvRdk8ttO0EuYL
+t0pVS2823VBFnSxzvDOOF9ytSNYN9jwp/3nMyi9jji43I/dSPas2b7rHjRA7
+tzhSZj4rMm6JQdPiMq+sjfsZX1aHrLFDUsrGznuL31BLAQIXCxQAAAAIAGy9
+ll0I1a2C5gIAACILAAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAcq
+CytrUEsFBgAAAAABAAEAPgAAABwDAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Requisito Arquitectónicamente Significativo" metatype="RAS" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Requirement"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ID RAS" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Servicio de archivos" metatype="Servicio de archivos" notes="" cx="0" cy="0" bgcolor="7798646" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_SystemSoftware" baseStereotypes="Archimate2::ArchiMate_SystemSoftware">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Servidor" metatype="Servidor" notes="" cx="0" cy="0" bgcolor="12648384" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="Archimate2::ArchiMate_Node" baseStereotypes="Archimate2::ArchiMate_Node">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Gerencia=Gestión;Ambiente=Entorno;Función=Entorno;Servicio=Entorno;Rol Servidor=Entorno;Nube=Ubicación;Datacenter=Ubicación;"/>
+						<Property name="_tagGroups" value="Gestión,Entorno,Ubicación"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Datacenter" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Función" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerencia" type="" description="" unit="" values="" default=""/>
+					<Tag name="Hostname" type="" description="" unit="" values="" default=""/>
+					<Tag name="Implementa a" type="" description="" unit="" values="" default=""/>
+					<Tag name="IP Principal" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nube" type="" description="" unit="" values="" default=""/>
+					<Tag name="Rol Servidor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Sistema Operativo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Servidor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Procesador" type="" description="" unit="" values="" default=""/>
+					<Tag name="Memoria" type="" description="" unit="" values="" default=""/>
+					<Tag name="Almacenamiento" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Sistema" metatype="Sistema" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAACAmF03mo1SpAIAAMINAAAHAAAAc3RyLmRhdO2V3WrbQBCF
+v9sU+g6Lc2NDS/wTpw6hF6VJaaApgfS+qNbaFpElISkJIeSp+wJBRytZ/klI
+SmhujMFeWzM7Z84Zn8mY4ZFgMczxCIh4zzvu9L7DjN94hARMiTB8xtAixDIh
+p8WRi7veGJcTkzSiLD4BOR5/3B0BlhC/zojwmGPrnDJvjz0MX4kJiUkx+Moz
+jLnCkpIQY8iwTLkSghYnZKrl69kpcxJVLe6P9GRMwF8iWq5OwARDm+94ZPzC
+Y0r7hTd9UO2fwnVNTIsOHQx3GC6w5HwjICRs9NOmz5Chcnsc0tepT5cBHY4w
+3NcMhurSvCLWE/F1jCXDIyUVrgLZHueO7zNiaVcoNlbUS/vq02PkOhwx/A99
+nasTnyvG5ARS43U7Wpz67L+pUs/D3uMTg1qNA3ca0H0jNZ7L+D7dNcb3n0D9
+LwoO12YyxQqrR8RU3bUdjq6b4+7SqVP7XEIqJ80JicTXbu1su+q6jCwr+apT
+YPPETCyVA/0WEXNBILatHNroVTri3DmqL3UWrrjINapb8V1GGL6QMmZGwJme
+WvF1W1cpvsVy+BvNmV3aCbG6q3ReIK4c3DYcv8RZzEIqrw6FonDrslaq7FQz
+VnVT9BjKxT067p6nZrpf+0oxFdXpoKGHVVZAovlou/hSu0P3PxgxamRsxj3R
+DJd9l9un7NzW31b3k136V8TbPbPdM9s9s90za/c13albe1jlS+s75qnNMcVj
+Ih4LNHPntoH89vk+fsFJw8eX9Sk5TuTfObdS6pSMYyG52VD3h/bhJafOMyu1
+clI5WKlQWavCt+O0L2okQjij3fDodeY+Oq4Gju0BPX0eOM4fyxuu5FU7YTVv
+Tsy19I5p17cPl3b/jm6O6qjq7tWognf/kb4y8RJzid0Ycd+YgQdQSwECFAMU
+AAAACAAAgJhdN5qNUqQCAADCDQAABwAAAAAAAAAAAAAAgAEAAAAAc3RyLmRh
+dFBLBQYAAAAAAQABADUAAADJAgAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Tipo Sistema" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Solución" metatype="Solución" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAubm5iIiIZGJhZGJhZGJhZGJhiIiIubm5
+wMDAwMDAwMDAwMDAwMDAwMDAtLS0o6Ojo6Ojenp6RT41SUM5U01EUkxEeXl4
+o6Ojo6OjtLS0wMDAwMDAwMDAtLS0iYmJxMTExMTEvr6+qqqqqqqqq6urra2t
+wsLCyMjIyMjIjY2Ns7OzwMDAwMDAoqGhUExIWFRPWFRPWFRPWFRPWFRPWFRO
+WFRPWFRPWFRPWFRPUE1IoaGhwMDAwMDApqWlzJ9t6LV86LV86LV86LV86LV8
+6LV86LV86LV86LV86LV8zJ9tpqWlwMDAwMDApqWlzJ9t6LV86LV84K944K94
+Z1I6aFM64K944bF7676M67+Ozqh9paWkwMDAwMDApqWlzJ9t6LV86LV8X0w3
+Vkg1a11HbF1IV0g3YlRC78uj78uj0rKPpaSkwMDAwMDApqWlzJ9t6LV86LV8
+ZlM8Z1lJgoKBgoGAc2ZXbV5M78uj78uj0rKPpaSkwMDAwMDApqWlzJ9ton5X
+d15CZ1hDcGxowMDAwMDAcW5pgHZofWxZp45y1LiapKOjwMDAwMDAsLCwo4Ff
+k3NPsotgXUw4cWhcn5+fn56edG1iZ1xOup+Dm4p5qpyMr6+vwMDAwMDAsbGx
+pKSjeHd3mZaUbWpmiH5vg3prg3priH5vbmpml5WSc3Jwo6KhsbGxwMDAt7e3
+NXahc3h8np6ewMDAmJiXlZSUaWZiaWZilJOTmJeXwMDAnp6ednp+OHmgt7e3
+wMDAipCVra6vp6eowMDAnZ2dwMDApaWlpaWlwMDAnZ2dwMDAp6eorq+vipCV
+wMDAwMDAwMDAjY2TU1Cvj4+Qo6OjwMDArq6urq6uwMDAo6OjkJCQUEuwi4uT
+wMDAwMDAwMDAwMDAuLi4j46Vv7+/wMDAwMDAbHlya3hxwMDAwMDAvr6+j46V
+t7e4wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAkZeTkZaTwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAEwBmF2C/BzO9wMAADAOAAAHABEAc3RyLmRhdFVUDQAH3mIs
+a95iLGveYixrvVbbTlNBFN2vmPgPk/JyTOTSVhAwPhBAJREkgs+G9pRaKG09
+p0qJwX/1A3zyB1xr75nOOaUgVSQnnc5t39a+TS6f5FgG0hIn55h1pCeP5ZF8
+03EOpx+x28V+GydOXuJXkSbu92SIMcPqhb/7dYa7LUlxb4j7DVC05ASrFmbp
+mK6Hs3PsRRobl/A52ZI+bvfB04GGlE7HltJQXh87OeZt+aLaVGQHa0pM9WwX
+NwclimPo2pFfmFe8rA70cpLIG5zlcoSxjdVsnJ6q7H1o0QJCfcyf4DP+AeU5
+OcTpUF6BqosvWpdITVbwkUtV1rHirCbLUgeXgMzVGNWu2uzuUfMdRW8b5zlO
+M3zUjdotyYH3wB7+6U96sam3/t7KGuxc8/auYe9hrDxQu1J4qYnzjnrqf9kX
+ZzV59kD23ezFWS2pynPEXvDUqp/VEZEPY8k0T81qA3FfvuYN7t1swyzcp/ma
+s0nuNreKRk6sVRlsdsLqZ9ZxxQrngNWmYtiEnJ7qlPlzRiX3+iqrjb0TxZkr
+atmRz1p/iKeTS/w4Y70nTY41Nad81n/WcMZJQJT6parXRUEv3gi9IylYZmOG
+XfqHEtrKL/GI21jFf3EW6QeqCX3fxcgYmVepjIh59bTdjAgafrtjDAJeXDOe
+uBt6EPEr2u40p089cpTBPE8VvcBnEzwYlZb7tJ4c6fEy95ps4PZ3zZCRZofD
++Qgak3fuI8T0sg6VqQ6LagVl8YQ4BxlFz1KLoANzgrukCxFpHgxZEzlYN91H
+9MROSptHaivtpAfpqyjZqLjDqDGqYqxuCWsI44zVsSsWg8S0rRoYcrnHz86p
+e0PjIpOfumOnpPvh6UhTjHbKdP4LXt5DBXgn71FDNmHVEe4R9R3wZ9bQJybF
++DR0RgwZU8SN/g2vBnqfuFFzZspIsSV+5pOybGa80TXVJstUe3uUJZvPzHKz
+yLIsSgt2kpYy45slkQ+Ym99Nx33Uhi2xvOV8GxG1MUU/qw8h6m/T73bbTVKM
+VyLWQCScej9ytHpidB1fw7mi1SaxIcwwalP0dIgQevo6xvEG8940YJ23DrDg
+UaEtC6imVeQY82sRI6uMdYi7VZk/Scq9VexEx/coOVatWLleS6jXAamKYk79
+6EPzkNVEZg+1qMjtlcx6CSs548siIFTuvq9T7Noj1Kp/r1Kx48SqSASp791r
+1GGpRpVfDNb1Waky0F2q13axv62aXEyR+1YROxv3hfB+CFVt+pvBIpkymEFD
+dLhib7PXACvZQNh/E0SDvVXrvs/X4W/+r5a6/XW6lQm6df+SmqQ7h+7stfRD
+Mua+UorlOeXMnLJbgffkLeKe3mAX7SbCZ7g17YbF7ZX8BlBLAQIXCxQAAAAI
+AEwBmF2C/BzO9wMAADAOAAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQF
+AAfeYixrUEsFBgAAAAABAAEAPgAAAC0EAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado Implementación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Concepto de Arquitectura asociado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitectura" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+		</Stereotypes>
+		<TaggedValueTypes/>
+		<ViewDefinitions/>
+		<Metamodel/>
+	</Content>
+</UMLProfile>
