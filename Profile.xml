@@ -558,7 +558,7 @@ wMDAwMDAwMDAwMDA
 					</Apply>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="Decision de Arquitectura" metatype="Decisión de Arquitectura" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Decisión de Arquitectura" metatype="Decisión de Arquitectura" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="Feature">
 						<Property name="isStatic" value="false"/>
