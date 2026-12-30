@@ -3,6 +3,17 @@
 	<Documentation id="3FE0A06C22" name="ACH_General" version="1.0" alias="General" notes="Alias=General;"/>
 	<Content>
 		<Stereotypes>
+			<Stereotype name="Vista de Negocio" notes="" cx="313" cy="85" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ACH::Actor(UML::Class)" type="" description="" unit="" values="" default="Actor"/>
+					<Tag name="ACH::Cliente(UML::Class)" type="" description="" unit="" values="" default="Cliente"/>
+					<Tag name="ACH::Rol de Negocio(UML::Class)" type="" description="" unit="" values="" default="Rol de Negocio"/>
+					<Tag name="ACH::Tercero(UML::Class)" type="" description="" unit="" values="" default="Tercero"/>
+				</TaggedValues>
+			</Stereotype>
 			<Stereotype name="Vista Lógica de Solución" notes="" cx="325" cy="192" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="ToolboxPage"/>
@@ -45,7 +56,7 @@
 					<Tag name="EAUML::view" type="" description="" unit="" values="" default="Vista"/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="Vista de Implementación" notes="" cx="342" cy="192" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Vista de Implementación" notes="" cx="342" cy="218" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="ToolboxPage"/>
 				</AppliesTo>
